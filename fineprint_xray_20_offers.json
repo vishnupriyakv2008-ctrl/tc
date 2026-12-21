@@ -1,0 +1,2959 @@
+{
+  "dataset_name": "FinePrint X-Ray — 20 Synthetic Loan, BNPL & Credit Card Offers",
+  "version": "1.0.0",
+  "currency": "INR",
+  "gst_rate_pct": 18.0,
+  "record_count": 20,
+  "summary_counts": {
+    "fair_benchmarks": 5,
+    "predatory_or_misleading": 15,
+    "categories": {
+      "BNPL / Consumer EMI": 3,
+      "Credit Card EMI": 3,
+      "Credit Card Revolving": 2,
+      "Instant Loan": 6,
+      "No-Cost EMI": 3,
+      "Personal Loan": 3
+    }
+  },
+  "offers": [
+    {
+      "id": "FP-01",
+      "offer_name": "BharatTrust Transparent Personal Loan",
+      "lender_name": "BharatTrust Bank Ltd. (Scheduled Commercial Bank)",
+      "category": "Personal Loan",
+      "is_fair_benchmark": true,
+      "recommended_safe_switch_id": null,
+      "advertised_headline": "11.5% p.a. Reducing | 1% Processing Fee | Zero Hidden Charges",
+      "loan_terms": {
+        "principal_inr": 100000,
+        "tenure_months": 12,
+        "advertised_rate_pct": 11.5,
+        "rate_type": "reducing",
+        "equivalent_reducing_rate_before_fees_pct": 11.5,
+        "subvented_interest_rate_pct": 0.0,
+        "display_monthly_emi_inr": 8861.51
+      },
+      "disbursal_cut_breakdown": {
+        "disbursal_mode": "deducted_from_principal",
+        "sanctioned_amount_inr": 100000,
+        "processing_fee_inr": 1000.0,
+        "platform_or_doc_fee_inr": 0,
+        "forced_insurance_inr": 0,
+        "membership_fee_inr": 0,
+        "gst_on_upfront_fees_inr": 180.0,
+        "foregone_cash_discount_inr": 0,
+        "total_upfront_deducted_inr": 1180.0,
+        "net_received_inr": 98820.0,
+        "disbursal_cut_pct": 1.18
+      },
+      "true_cost_metrics": {
+        "monthly_irr_pct": 1.15,
+        "true_nominal_apr_pct": 13.76,
+        "true_effective_apr_pct": 14.66,
+        "apr_deception_gap_pct": 2.26,
+        "total_gst_on_emi_interest_inr": 0.0,
+        "total_repayment_inr": 106338.12,
+        "total_cost_of_credit_inr": 7518.12,
+        "trap_score": 4,
+        "risk_tier": "Safe / Transparent"
+      },
+      "simulators": {
+        "penalties": {
+          "bounce_charge_inr": 350,
+          "late_fee_inr": 250,
+          "penal_interest_monthly_pct": 1.5,
+          "penal_compounding": false
+        },
+        "miss_1_emi_6m_extra_cost_inr": 1649.09,
+        "minimum_due_pct": null,
+        "minimum_due_floor_inr": null,
+        "rollover_fee_per_15d_inr": 0,
+        "foreclosure": {
+          "lock_in_months": 0,
+          "foreclosure_fee_pct": 1.0,
+          "note": "Allowed anytime with a flat 1% fee on remaining principal."
+        }
+      },
+      "rbi_kfs_compliance": {
+        "checks": {
+          "apr_disclosed_upfront": true,
+          "cooling_off_period_included": true,
+          "non_compounding_penal_charges": true,
+          "rbi_registered_lender_named": true,
+          "no_forced_bundling": true
+        },
+        "score_out_of_5": 5,
+        "grade": "A"
+      },
+      "fine_print": {
+        "raw_terms_snippet": "Interest is charged at 11.5% p.a. on a monthly reducing balance. Processing fee is 1% + 18% GST. Borrowers receive a 3-day cooling-off window to exit without penalty. Penal charges of 1.5% per month apply strictly on overdue principal without compounding.",
+        "highlighted_clauses": [
+          {
+            "phrase": "3-day cooling-off window to exit without penalty",
+            "severity": "low",
+            "plain_english": "Consumer-friendly: You can cancel the loan within 3 days by returning the principal with no foreclosure fee."
+          },
+          {
+            "phrase": "strictly on overdue principal without compounding",
+            "severity": "low",
+            "plain_english": "RBI-compliant: Late charges will not snowball into interest-on-interest."
+          }
+        ]
+      },
+      "amortization_schedule": [
+        {
+          "month": 1,
+          "emi_inr": 8861.51,
+          "principal_inr": 7903.17,
+          "interest_inr": 958.33,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 92096.83
+        },
+        {
+          "month": 2,
+          "emi_inr": 8861.51,
+          "principal_inr": 7978.91,
+          "interest_inr": 882.59,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 84117.92
+        },
+        {
+          "month": 3,
+          "emi_inr": 8861.51,
+          "principal_inr": 8055.38,
+          "interest_inr": 806.13,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 76062.54
+        },
+        {
+          "month": 4,
+          "emi_inr": 8861.51,
+          "principal_inr": 8132.57,
+          "interest_inr": 728.93,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 67929.97
+        },
+        {
+          "month": 5,
+          "emi_inr": 8861.51,
+          "principal_inr": 8210.51,
+          "interest_inr": 651.0,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 59719.46
+        },
+        {
+          "month": 6,
+          "emi_inr": 8861.51,
+          "principal_inr": 8289.19,
+          "interest_inr": 572.31,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 51430.27
+        },
+        {
+          "month": 7,
+          "emi_inr": 8861.51,
+          "principal_inr": 8368.63,
+          "interest_inr": 492.87,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 43061.63
+        },
+        {
+          "month": 8,
+          "emi_inr": 8861.51,
+          "principal_inr": 8448.83,
+          "interest_inr": 412.67,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 34612.8
+        },
+        {
+          "month": 9,
+          "emi_inr": 8861.51,
+          "principal_inr": 8529.8,
+          "interest_inr": 331.71,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 26083.0
+        },
+        {
+          "month": 10,
+          "emi_inr": 8861.51,
+          "principal_inr": 8611.54,
+          "interest_inr": 249.96,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 17471.46
+        },
+        {
+          "month": 11,
+          "emi_inr": 8861.51,
+          "principal_inr": 8694.07,
+          "interest_inr": 167.43,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 8777.39
+        },
+        {
+          "month": 12,
+          "emi_inr": 8861.51,
+          "principal_inr": 8777.39,
+          "interest_inr": 84.12,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 0.0
+        }
+      ]
+    },
+    {
+      "id": "FP-02",
+      "offer_name": "Janata Public Bank Salary Assist",
+      "lender_name": "Janata Public Bank (PSU Bank)",
+      "category": "Personal Loan",
+      "is_fair_benchmark": true,
+      "recommended_safe_switch_id": null,
+      "advertised_headline": "10.75% p.a. Reducing | Flat ₹500 Fee | 0% Foreclosure",
+      "loan_terms": {
+        "principal_inr": 50000,
+        "tenure_months": 12,
+        "advertised_rate_pct": 10.75,
+        "rate_type": "reducing",
+        "equivalent_reducing_rate_before_fees_pct": 10.75,
+        "subvented_interest_rate_pct": 0.0,
+        "display_monthly_emi_inr": 4413.25
+      },
+      "disbursal_cut_breakdown": {
+        "disbursal_mode": "deducted_from_principal",
+        "sanctioned_amount_inr": 50000,
+        "processing_fee_inr": 500.0,
+        "platform_or_doc_fee_inr": 0,
+        "forced_insurance_inr": 0,
+        "membership_fee_inr": 0,
+        "gst_on_upfront_fees_inr": 90.0,
+        "foregone_cash_discount_inr": 0,
+        "total_upfront_deducted_inr": 590.0,
+        "net_received_inr": 49410.0,
+        "disbursal_cut_pct": 1.18
+      },
+      "true_cost_metrics": {
+        "monthly_irr_pct": 1.08,
+        "true_nominal_apr_pct": 13.0,
+        "true_effective_apr_pct": 13.81,
+        "apr_deception_gap_pct": 2.25,
+        "total_gst_on_emi_interest_inr": 0.0,
+        "total_repayment_inr": 52959.0,
+        "total_cost_of_credit_inr": 3549.0,
+        "trap_score": 4,
+        "risk_tier": "Safe / Transparent"
+      },
+      "simulators": {
+        "penalties": {
+          "bounce_charge_inr": 250,
+          "late_fee_inr": 150,
+          "penal_interest_monthly_pct": 1.0,
+          "penal_compounding": false
+        },
+        "miss_1_emi_6m_extra_cost_inr": 784.46,
+        "minimum_due_pct": null,
+        "minimum_due_floor_inr": null,
+        "rollover_fee_per_15d_inr": 0,
+        "foreclosure": {
+          "lock_in_months": 0,
+          "foreclosure_fee_pct": 0.0,
+          "note": "Zero prepayment or foreclosure charges from Day 1."
+        }
+      },
+      "rbi_kfs_compliance": {
+        "checks": {
+          "apr_disclosed_upfront": true,
+          "cooling_off_period_included": true,
+          "non_compounding_penal_charges": true,
+          "rbi_registered_lender_named": true,
+          "no_forced_bundling": true
+        },
+        "score_out_of_5": 5,
+        "grade": "A"
+      },
+      "fine_print": {
+        "raw_terms_snippet": "Sanctioned at 10.75% p.a. reducing balance with a one-time ₹500 + GST processing fee. Full Key Fact Statement with exact APR is issued before e-sign. Zero foreclosure charges apply if you close early.",
+        "highlighted_clauses": [
+          {
+            "phrase": "Zero foreclosure charges apply if you close early",
+            "severity": "low",
+            "plain_english": "Great term: You can pay off the loan early anytime and save on future interest."
+          }
+        ]
+      },
+      "amortization_schedule": [
+        {
+          "month": 1,
+          "emi_inr": 4413.25,
+          "principal_inr": 3965.34,
+          "interest_inr": 447.92,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 46034.66
+        },
+        {
+          "month": 2,
+          "emi_inr": 4413.25,
+          "principal_inr": 4000.86,
+          "interest_inr": 412.39,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 42033.8
+        },
+        {
+          "month": 3,
+          "emi_inr": 4413.25,
+          "principal_inr": 4036.7,
+          "interest_inr": 376.55,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 37997.1
+        },
+        {
+          "month": 4,
+          "emi_inr": 4413.25,
+          "principal_inr": 4072.86,
+          "interest_inr": 340.39,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 33924.24
+        },
+        {
+          "month": 5,
+          "emi_inr": 4413.25,
+          "principal_inr": 4109.35,
+          "interest_inr": 303.9,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 29814.89
+        },
+        {
+          "month": 6,
+          "emi_inr": 4413.25,
+          "principal_inr": 4146.16,
+          "interest_inr": 267.09,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 25668.72
+        },
+        {
+          "month": 7,
+          "emi_inr": 4413.25,
+          "principal_inr": 4183.31,
+          "interest_inr": 229.95,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 21485.42
+        },
+        {
+          "month": 8,
+          "emi_inr": 4413.25,
+          "principal_inr": 4220.78,
+          "interest_inr": 192.47,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 17264.64
+        },
+        {
+          "month": 9,
+          "emi_inr": 4413.25,
+          "principal_inr": 4258.59,
+          "interest_inr": 154.66,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 13006.05
+        },
+        {
+          "month": 10,
+          "emi_inr": 4413.25,
+          "principal_inr": 4296.74,
+          "interest_inr": 116.51,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 8709.3
+        },
+        {
+          "month": 11,
+          "emi_inr": 4413.25,
+          "principal_inr": 4335.23,
+          "interest_inr": 78.02,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 4374.07
+        },
+        {
+          "month": 12,
+          "emi_inr": 4413.25,
+          "principal_inr": 4374.07,
+          "interest_inr": 39.18,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 0.0
+        }
+      ]
+    },
+    {
+      "id": "FP-03",
+      "offer_name": "ClearCredit Fair Micro-Loan",
+      "lender_name": "ClearCredit Finance Pvt. Ltd. (RBI-Registered NBFC)",
+      "category": "Instant Loan",
+      "is_fair_benchmark": true,
+      "recommended_safe_switch_id": null,
+      "advertised_headline": "14.5% p.a. Reducing | 1.5% Fee | Instant Digital KFS",
+      "loan_terms": {
+        "principal_inr": 25000,
+        "tenure_months": 6,
+        "advertised_rate_pct": 14.5,
+        "rate_type": "reducing",
+        "equivalent_reducing_rate_before_fees_pct": 14.5,
+        "subvented_interest_rate_pct": 0.0,
+        "display_monthly_emi_inr": 4344.65
+      },
+      "disbursal_cut_breakdown": {
+        "disbursal_mode": "deducted_from_principal",
+        "sanctioned_amount_inr": 25000,
+        "processing_fee_inr": 375.0,
+        "platform_or_doc_fee_inr": 0,
+        "forced_insurance_inr": 0,
+        "membership_fee_inr": 0,
+        "gst_on_upfront_fees_inr": 67.5,
+        "foregone_cash_discount_inr": 0,
+        "total_upfront_deducted_inr": 442.5,
+        "net_received_inr": 24557.5,
+        "disbursal_cut_pct": 1.77
+      },
+      "true_cost_metrics": {
+        "monthly_irr_pct": 1.73,
+        "true_nominal_apr_pct": 20.79,
+        "true_effective_apr_pct": 22.89,
+        "apr_deception_gap_pct": 6.29,
+        "total_gst_on_emi_interest_inr": 0.0,
+        "total_repayment_inr": 26067.9,
+        "total_cost_of_credit_inr": 1510.4,
+        "trap_score": 9,
+        "risk_tier": "Safe / Transparent"
+      },
+      "simulators": {
+        "penalties": {
+          "bounce_charge_inr": 300,
+          "late_fee_inr": 200,
+          "penal_interest_monthly_pct": 1.5,
+          "penal_compounding": false
+        },
+        "miss_1_emi_6m_extra_cost_inr": 1051.4,
+        "minimum_due_pct": null,
+        "minimum_due_floor_inr": null,
+        "rollover_fee_per_15d_inr": 0,
+        "foreclosure": {
+          "lock_in_months": 1,
+          "foreclosure_fee_pct": 1.0,
+          "note": "1-month minimum tenure, then 1% on balance."
+        }
+      },
+      "rbi_kfs_compliance": {
+        "checks": {
+          "apr_disclosed_upfront": true,
+          "cooling_off_period_included": true,
+          "non_compounding_penal_charges": true,
+          "rbi_registered_lender_named": true,
+          "no_forced_bundling": true
+        },
+        "score_out_of_5": 5,
+        "grade": "A"
+      },
+      "fine_print": {
+        "raw_terms_snippet": "14.5% p.a. reducing balance. Processing fee 1.5% + GST. Insurance is strictly optional and unchecked by default. App requests only camera and location for video KYC; contact list access is never requested.",
+        "highlighted_clauses": [
+          {
+            "phrase": "Insurance is strictly optional and unchecked by default",
+            "severity": "low",
+            "plain_english": "Transparent: No hidden forced add-ons deducted from your payout."
+          }
+        ]
+      },
+      "amortization_schedule": [
+        {
+          "month": 1,
+          "emi_inr": 4344.65,
+          "principal_inr": 4042.56,
+          "interest_inr": 302.08,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 20957.44
+        },
+        {
+          "month": 2,
+          "emi_inr": 4344.65,
+          "principal_inr": 4091.41,
+          "interest_inr": 253.24,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 16866.03
+        },
+        {
+          "month": 3,
+          "emi_inr": 4344.65,
+          "principal_inr": 4140.85,
+          "interest_inr": 203.8,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 12725.18
+        },
+        {
+          "month": 4,
+          "emi_inr": 4344.65,
+          "principal_inr": 4190.88,
+          "interest_inr": 153.76,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 8534.3
+        },
+        {
+          "month": 5,
+          "emi_inr": 4344.65,
+          "principal_inr": 4241.52,
+          "interest_inr": 103.12,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 4292.77
+        },
+        {
+          "month": 6,
+          "emi_inr": 4344.65,
+          "principal_inr": 4292.77,
+          "interest_inr": 51.87,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 0.0
+        }
+      ]
+    },
+    {
+      "id": "FP-04",
+      "offer_name": "MetroBank SmartCard EMI",
+      "lender_name": "MetroBank Ltd.",
+      "category": "Credit Card EMI",
+      "is_fair_benchmark": true,
+      "recommended_safe_switch_id": null,
+      "advertised_headline": "13.5% p.a. Reducing Card EMI | ₹299 Flat Fee",
+      "loan_terms": {
+        "principal_inr": 40000,
+        "tenure_months": 9,
+        "advertised_rate_pct": 13.5,
+        "rate_type": "reducing",
+        "equivalent_reducing_rate_before_fees_pct": 13.5,
+        "subvented_interest_rate_pct": 0.0,
+        "display_monthly_emi_inr": 4698.17
+      },
+      "disbursal_cut_breakdown": {
+        "disbursal_mode": "billed_on_statement",
+        "sanctioned_amount_inr": 40000,
+        "processing_fee_inr": 299.0,
+        "platform_or_doc_fee_inr": 0,
+        "forced_insurance_inr": 0,
+        "membership_fee_inr": 0,
+        "gst_on_upfront_fees_inr": 53.82,
+        "foregone_cash_discount_inr": 0,
+        "total_upfront_deducted_inr": 352.82,
+        "net_received_inr": 40000,
+        "disbursal_cut_pct": 0.0
+      },
+      "true_cost_metrics": {
+        "monthly_irr_pct": 1.51,
+        "true_nominal_apr_pct": 18.1,
+        "true_effective_apr_pct": 19.68,
+        "apr_deception_gap_pct": 4.6,
+        "total_gst_on_emi_interest_inr": 411.04,
+        "total_repayment_inr": 43047.4,
+        "total_cost_of_credit_inr": 3047.4,
+        "trap_score": 9,
+        "risk_tier": "Safe / Transparent"
+      },
+      "simulators": {
+        "penalties": {
+          "bounce_charge_inr": 400,
+          "late_fee_inr": 350,
+          "penal_interest_monthly_pct": 2.0,
+          "penal_compounding": false
+        },
+        "miss_1_emi_6m_extra_cost_inr": 1550.26,
+        "minimum_due_pct": null,
+        "minimum_due_floor_inr": null,
+        "rollover_fee_per_15d_inr": 0,
+        "foreclosure": {
+          "lock_in_months": 0,
+          "foreclosure_fee_pct": 2.0,
+          "note": "2% foreclosure charge on remaining principal."
+        }
+      },
+      "rbi_kfs_compliance": {
+        "checks": {
+          "apr_disclosed_upfront": true,
+          "cooling_off_period_included": true,
+          "non_compounding_penal_charges": true,
+          "rbi_registered_lender_named": true,
+          "no_forced_bundling": true
+        },
+        "score_out_of_5": 5,
+        "grade": "A"
+      },
+      "fine_print": {
+        "raw_terms_snippet": "Converted to 9 monthly EMIs at 13.5% p.a. reducing balance. A flat ₹299 + GST processing fee is billed on the first statement. As per tax law, 18% GST applies to the monthly interest component.",
+        "highlighted_clauses": [
+          {
+            "phrase": "18% GST applies to the monthly interest component",
+            "severity": "medium",
+            "plain_english": "Standard for credit card EMIs in India—adds ~2.4% to your effective cost, clearly disclosed here."
+          }
+        ]
+      },
+      "amortization_schedule": [
+        {
+          "month": 1,
+          "emi_inr": 4779.17,
+          "principal_inr": 4248.17,
+          "interest_inr": 450.0,
+          "gst_on_interest_inr": 81.0,
+          "closing_balance_inr": 35751.83
+        },
+        {
+          "month": 2,
+          "emi_inr": 4770.57,
+          "principal_inr": 4295.96,
+          "interest_inr": 402.21,
+          "gst_on_interest_inr": 72.4,
+          "closing_balance_inr": 31455.86
+        },
+        {
+          "month": 3,
+          "emi_inr": 4761.87,
+          "principal_inr": 4344.29,
+          "interest_inr": 353.88,
+          "gst_on_interest_inr": 63.7,
+          "closing_balance_inr": 27111.57
+        },
+        {
+          "month": 4,
+          "emi_inr": 4753.07,
+          "principal_inr": 4393.17,
+          "interest_inr": 305.01,
+          "gst_on_interest_inr": 54.9,
+          "closing_balance_inr": 22718.4
+        },
+        {
+          "month": 5,
+          "emi_inr": 4744.18,
+          "principal_inr": 4442.59,
+          "interest_inr": 255.58,
+          "gst_on_interest_inr": 46.0,
+          "closing_balance_inr": 18275.81
+        },
+        {
+          "month": 6,
+          "emi_inr": 4735.18,
+          "principal_inr": 4492.57,
+          "interest_inr": 205.6,
+          "gst_on_interest_inr": 37.01,
+          "closing_balance_inr": 13783.24
+        },
+        {
+          "month": 7,
+          "emi_inr": 4726.08,
+          "principal_inr": 4543.11,
+          "interest_inr": 155.06,
+          "gst_on_interest_inr": 27.91,
+          "closing_balance_inr": 9240.13
+        },
+        {
+          "month": 8,
+          "emi_inr": 4716.88,
+          "principal_inr": 4594.22,
+          "interest_inr": 103.95,
+          "gst_on_interest_inr": 18.71,
+          "closing_balance_inr": 4645.91
+        },
+        {
+          "month": 9,
+          "emi_inr": 4707.58,
+          "principal_inr": 4645.91,
+          "interest_inr": 52.27,
+          "gst_on_interest_inr": 9.41,
+          "closing_balance_inr": 0.0
+        }
+      ]
+    },
+    {
+      "id": "FP-05",
+      "offer_name": "SafeBazaar Honest 6M Consumer Loan",
+      "lender_name": "SafeBazaar FinServe (RBI-Registered NBFC)",
+      "category": "BNPL / Consumer EMI",
+      "is_fair_benchmark": true,
+      "recommended_safe_switch_id": null,
+      "advertised_headline": "12% p.a. Reducing | Keep Full Cash Discount | ₹199 Fee",
+      "loan_terms": {
+        "principal_inr": 30000,
+        "tenure_months": 6,
+        "advertised_rate_pct": 12.0,
+        "rate_type": "reducing",
+        "equivalent_reducing_rate_before_fees_pct": 12.0,
+        "subvented_interest_rate_pct": 0.0,
+        "display_monthly_emi_inr": 5176.45
+      },
+      "disbursal_cut_breakdown": {
+        "disbursal_mode": "billed_on_statement",
+        "sanctioned_amount_inr": 30000,
+        "processing_fee_inr": 199.0,
+        "platform_or_doc_fee_inr": 0,
+        "forced_insurance_inr": 0,
+        "membership_fee_inr": 0,
+        "gst_on_upfront_fees_inr": 35.82,
+        "foregone_cash_discount_inr": 0,
+        "total_upfront_deducted_inr": 234.82,
+        "net_received_inr": 30000,
+        "disbursal_cut_pct": 0.0
+      },
+      "true_cost_metrics": {
+        "monthly_irr_pct": 1.23,
+        "true_nominal_apr_pct": 14.72,
+        "true_effective_apr_pct": 15.75,
+        "apr_deception_gap_pct": 2.72,
+        "total_gst_on_emi_interest_inr": 0.0,
+        "total_repayment_inr": 31293.52,
+        "total_cost_of_credit_inr": 1293.52,
+        "trap_score": 3,
+        "risk_tier": "Safe / Transparent"
+      },
+      "simulators": {
+        "penalties": {
+          "bounce_charge_inr": 250,
+          "late_fee_inr": 200,
+          "penal_interest_monthly_pct": 1.5,
+          "penal_compounding": false
+        },
+        "miss_1_emi_6m_extra_cost_inr": 1080.74,
+        "minimum_due_pct": null,
+        "minimum_due_floor_inr": null,
+        "rollover_fee_per_15d_inr": 0,
+        "foreclosure": {
+          "lock_in_months": 0,
+          "foreclosure_fee_pct": 0.0,
+          "note": "Close anytime with ₹0 penalty."
+        }
+      },
+      "rbi_kfs_compliance": {
+        "checks": {
+          "apr_disclosed_upfront": true,
+          "cooling_off_period_included": true,
+          "non_compounding_penal_charges": true,
+          "rbi_registered_lender_named": true,
+          "no_forced_bundling": true
+        },
+        "score_out_of_5": 5,
+        "grade": "A"
+      },
+      "fine_print": {
+        "raw_terms_snippet": "12% p.a. reducing balance with ₹199 + GST file charge. Upfront merchant cash discounts remain fully eligible. Zero foreclosure penalty.",
+        "highlighted_clauses": [
+          {
+            "phrase": "Upfront merchant cash discounts remain fully eligible",
+            "severity": "low",
+            "plain_english": "Honest pricing: Unlike fake 0% EMIs, you don't lose the instant cash discount."
+          }
+        ]
+      },
+      "amortization_schedule": [
+        {
+          "month": 1,
+          "emi_inr": 5176.45,
+          "principal_inr": 4876.45,
+          "interest_inr": 300.0,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 25123.55
+        },
+        {
+          "month": 2,
+          "emi_inr": 5176.45,
+          "principal_inr": 4925.22,
+          "interest_inr": 251.24,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 20198.33
+        },
+        {
+          "month": 3,
+          "emi_inr": 5176.45,
+          "principal_inr": 4974.47,
+          "interest_inr": 201.98,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 15223.87
+        },
+        {
+          "month": 4,
+          "emi_inr": 5176.45,
+          "principal_inr": 5024.21,
+          "interest_inr": 152.24,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 10199.65
+        },
+        {
+          "month": 5,
+          "emi_inr": 5176.45,
+          "principal_inr": 5074.45,
+          "interest_inr": 102.0,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 5125.2
+        },
+        {
+          "month": 6,
+          "emi_inr": 5176.45,
+          "principal_inr": 5125.2,
+          "interest_inr": 51.25,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 0.0
+        }
+      ]
+    },
+    {
+      "id": "FP-06",
+      "offer_name": "ZapCash 30-Day Express Payday",
+      "lender_name": "ZapCash Digital (Undisclosed Lending Partner)",
+      "category": "Instant Loan",
+      "is_fair_benchmark": false,
+      "recommended_safe_switch_id": "FP-03",
+      "advertised_headline": "Just 2% Interest! Cash in 3 Minutes — No Paperwork",
+      "loan_terms": {
+        "principal_inr": 15000,
+        "tenure_months": 1,
+        "advertised_rate_pct": 24.0,
+        "rate_type": "flat",
+        "equivalent_reducing_rate_before_fees_pct": 24.0,
+        "subvented_interest_rate_pct": 0.0,
+        "display_monthly_emi_inr": 15300.0
+      },
+      "disbursal_cut_breakdown": {
+        "disbursal_mode": "deducted_from_principal",
+        "sanctioned_amount_inr": 15000,
+        "processing_fee_inr": 1200.0,
+        "platform_or_doc_fee_inr": 450,
+        "forced_insurance_inr": 499,
+        "membership_fee_inr": 0,
+        "gst_on_upfront_fees_inr": 386.82,
+        "foregone_cash_discount_inr": 0,
+        "total_upfront_deducted_inr": 2535.82,
+        "net_received_inr": 12464.18,
+        "disbursal_cut_pct": 16.91
+      },
+      "true_cost_metrics": {
+        "monthly_irr_pct": 22.75,
+        "true_nominal_apr_pct": 273.02,
+        "true_effective_apr_pct": 1070.4,
+        "apr_deception_gap_pct": 249.02,
+        "total_gst_on_emi_interest_inr": 0.0,
+        "total_repayment_inr": 15300.0,
+        "total_cost_of_credit_inr": 2835.82,
+        "trap_score": 100,
+        "risk_tier": "Predatory Trap"
+      },
+      "simulators": {
+        "penalties": {
+          "bounce_charge_inr": 750,
+          "late_fee_inr": 600,
+          "penal_interest_monthly_pct": 18.0,
+          "penal_compounding": true
+        },
+        "miss_1_emi_6m_extra_cost_inr": 32276.75,
+        "minimum_due_pct": null,
+        "minimum_due_floor_inr": null,
+        "rollover_fee_per_15d_inr": 1500,
+        "foreclosure": {
+          "lock_in_months": 1,
+          "foreclosure_fee_pct": 5.0,
+          "note": "Full 30-day interest + 5% fee charged even if repaid on Day 5."
+        }
+      },
+      "rbi_kfs_compliance": {
+        "checks": {
+          "apr_disclosed_upfront": false,
+          "cooling_off_period_included": false,
+          "non_compounding_penal_charges": false,
+          "rbi_registered_lender_named": false,
+          "no_forced_bundling": false
+        },
+        "score_out_of_5": 0,
+        "grade": "F"
+      },
+      "fine_print": {
+        "raw_terms_snippet": "Loan disbursed through partner entities. Upfront 8% processing fee, ₹450 tech fee, and mandatory ₹499 Credit Shield plan (+18% GST) are deducted prior to disbursal. Delayed repayment incurs 0.6% daily compounding penal interest plus ₹1,500 per 15-day extension. User grants continuous access to SMS, contacts, and gallery for risk monitoring.",
+        "highlighted_clauses": [
+          {
+            "phrase": "mandatory ₹499 Credit Shield plan (+18% GST) are deducted prior to disbursal",
+            "severity": "high",
+            "plain_english": "Disbursal trap: You receive ₹2,535 less in hand, yet pay interest on the full ₹15,000."
+          },
+          {
+            "phrase": "0.6% daily compounding penal interest plus ₹1,500 per 15-day extension",
+            "severity": "high",
+            "plain_english": "Debt spiral: Missing the due date compounds at ~18%/month—doubling your debt in months."
+          },
+          {
+            "phrase": "continuous access to SMS, contacts, and gallery",
+            "severity": "high",
+            "plain_english": "Privacy red flag: Violates RBI digital lending norms and is commonly used for harassment."
+          }
+        ]
+      },
+      "amortization_schedule": [
+        {
+          "month": 1,
+          "emi_inr": 15300.0,
+          "principal_inr": 15000.0,
+          "interest_inr": 300.0,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 0.0
+        }
+      ]
+    },
+    {
+      "id": "FP-07",
+      "offer_name": "FlashRupee Instant Personal Cash",
+      "lender_name": "FlashRupee App (via ApexFin NBFC)",
+      "category": "Instant Loan",
+      "is_fair_benchmark": false,
+      "recommended_safe_switch_id": "FP-02",
+      "advertised_headline": "14% Flat Rate! ₹50,000 Approved Instantly",
+      "loan_terms": {
+        "principal_inr": 50000,
+        "tenure_months": 6,
+        "advertised_rate_pct": 14.0,
+        "rate_type": "flat",
+        "equivalent_reducing_rate_before_fees_pct": 23.62,
+        "subvented_interest_rate_pct": 0.0,
+        "display_monthly_emi_inr": 8916.67
+      },
+      "disbursal_cut_breakdown": {
+        "disbursal_mode": "deducted_from_principal",
+        "sanctioned_amount_inr": 50000,
+        "processing_fee_inr": 3000.0,
+        "platform_or_doc_fee_inr": 500,
+        "forced_insurance_inr": 1800,
+        "membership_fee_inr": 0,
+        "gst_on_upfront_fees_inr": 954.0,
+        "foregone_cash_discount_inr": 0,
+        "total_upfront_deducted_inr": 6254.0,
+        "net_received_inr": 43746.0,
+        "disbursal_cut_pct": 12.51
+      },
+      "true_cost_metrics": {
+        "monthly_irr_pct": 6.07,
+        "true_nominal_apr_pct": 72.87,
+        "true_effective_apr_pct": 102.89,
+        "apr_deception_gap_pct": 58.87,
+        "total_gst_on_emi_interest_inr": 0.0,
+        "total_repayment_inr": 53500.02,
+        "total_cost_of_credit_inr": 9754.02,
+        "trap_score": 100,
+        "risk_tier": "Predatory Trap"
+      },
+      "simulators": {
+        "penalties": {
+          "bounce_charge_inr": 800,
+          "late_fee_inr": 500,
+          "penal_interest_monthly_pct": 6.0,
+          "penal_compounding": true
+        },
+        "miss_1_emi_6m_extra_cost_inr": 5937.52,
+        "minimum_due_pct": null,
+        "minimum_due_floor_inr": null,
+        "rollover_fee_per_15d_inr": 1200,
+        "foreclosure": {
+          "lock_in_months": 3,
+          "foreclosure_fee_pct": 5.0,
+          "note": "No early closure for 3 months; 5% + GST penalty thereafter."
+        }
+      },
+      "rbi_kfs_compliance": {
+        "checks": {
+          "apr_disclosed_upfront": false,
+          "cooling_off_period_included": false,
+          "non_compounding_penal_charges": false,
+          "rbi_registered_lender_named": true,
+          "no_forced_bundling": false
+        },
+        "score_out_of_5": 1,
+        "grade": "F"
+      },
+      "fine_print": {
+        "raw_terms_snippet": "Interest calculated at 14% p.a. flat. Processing fee (6%), platform fee (₹500), and pre-selected Credit Shield Insurance (₹1,800) plus 18% GST are deducted from disbursed principal. Borrower authorizes uncapped e-NACH auto-debit mandate. Overdue EMIs attract 6% monthly compounding penal interest.",
+        "highlighted_clauses": [
+          {
+            "phrase": "14% p.a. flat",
+            "severity": "medium",
+            "plain_english": "Flat-rate illusion: 14% flat over 6 months equals ~23.6% reducing even before fees."
+          },
+          {
+            "phrase": "pre-selected Credit Shield Insurance (₹1,800) plus 18% GST are deducted from disbursed principal",
+            "severity": "high",
+            "plain_english": "Forced bundle: Over ₹6,200 is shaved off upfront—you only receive ₹43,746 in your bank."
+          },
+          {
+            "phrase": "authorizes uncapped e-NACH auto-debit mandate",
+            "severity": "high",
+            "plain_english": "Account risk: Lender can pull penalty fees automatically without a fixed EMI ceiling."
+          }
+        ]
+      },
+      "amortization_schedule": [
+        {
+          "month": 1,
+          "emi_inr": 8916.67,
+          "principal_inr": 8333.33,
+          "interest_inr": 583.33,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 41666.67
+        },
+        {
+          "month": 2,
+          "emi_inr": 8916.67,
+          "principal_inr": 8333.33,
+          "interest_inr": 583.33,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 33333.33
+        },
+        {
+          "month": 3,
+          "emi_inr": 8916.67,
+          "principal_inr": 8333.33,
+          "interest_inr": 583.33,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 25000.0
+        },
+        {
+          "month": 4,
+          "emi_inr": 8916.67,
+          "principal_inr": 8333.33,
+          "interest_inr": 583.33,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 16666.67
+        },
+        {
+          "month": 5,
+          "emi_inr": 8916.67,
+          "principal_inr": 8333.33,
+          "interest_inr": 583.33,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 8333.33
+        },
+        {
+          "month": 6,
+          "emi_inr": 8916.67,
+          "principal_inr": 8333.33,
+          "interest_inr": 583.33,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 0.0
+        }
+      ]
+    },
+    {
+      "id": "FP-08",
+      "offer_name": "QuickPaisa 90-Day Micro-Credit",
+      "lender_name": "QuickPaisa Tech (Unverified Partner)",
+      "category": "Instant Loan",
+      "is_fair_benchmark": false,
+      "recommended_safe_switch_id": "FP-03",
+      "advertised_headline": "Only 1.5% Per Month! Zero Collateral Needed",
+      "loan_terms": {
+        "principal_inr": 20000,
+        "tenure_months": 3,
+        "advertised_rate_pct": 18.0,
+        "rate_type": "flat",
+        "equivalent_reducing_rate_before_fees_pct": 26.8,
+        "subvented_interest_rate_pct": 0.0,
+        "display_monthly_emi_inr": 6966.67
+      },
+      "disbursal_cut_breakdown": {
+        "disbursal_mode": "deducted_from_principal",
+        "sanctioned_amount_inr": 20000,
+        "processing_fee_inr": 1500.0,
+        "platform_or_doc_fee_inr": 350,
+        "forced_insurance_inr": 0,
+        "membership_fee_inr": 699,
+        "gst_on_upfront_fees_inr": 458.82,
+        "foregone_cash_discount_inr": 0,
+        "total_upfront_deducted_inr": 3007.82,
+        "net_received_inr": 16992.18,
+        "disbursal_cut_pct": 15.04
+      },
+      "true_cost_metrics": {
+        "monthly_irr_pct": 11.11,
+        "true_nominal_apr_pct": 133.31,
+        "true_effective_apr_pct": 254.01,
+        "apr_deception_gap_pct": 115.31,
+        "total_gst_on_emi_interest_inr": 0.0,
+        "total_repayment_inr": 20900.01,
+        "total_cost_of_credit_inr": 3907.83,
+        "trap_score": 100,
+        "risk_tier": "Predatory Trap"
+      },
+      "simulators": {
+        "penalties": {
+          "bounce_charge_inr": 650,
+          "late_fee_inr": 500,
+          "penal_interest_monthly_pct": 9.0,
+          "penal_compounding": true
+        },
+        "miss_1_emi_6m_extra_cost_inr": 6923.22,
+        "minimum_due_pct": null,
+        "minimum_due_floor_inr": null,
+        "rollover_fee_per_15d_inr": 950,
+        "foreclosure": {
+          "lock_in_months": 3,
+          "foreclosure_fee_pct": 5.0,
+          "note": "Early repayment prohibited; full 3-month interest is mandatory."
+        }
+      },
+      "rbi_kfs_compliance": {
+        "checks": {
+          "apr_disclosed_upfront": false,
+          "cooling_off_period_included": false,
+          "non_compounding_penal_charges": false,
+          "rbi_registered_lender_named": false,
+          "no_forced_bundling": false
+        },
+        "score_out_of_5": 0,
+        "grade": "F"
+      },
+      "fine_print": {
+        "raw_terms_snippet": "1.5% monthly flat interest. A 7.5% processing fee, ₹350 onboarding charge, and ₹699 Gold Membership fee (+18% GST) are deducted before payout. Prepayment does not reduce total interest payable. Late payments incur ₹500 flat fee plus 9% monthly compounding penal charge.",
+        "highlighted_clauses": [
+          {
+            "phrase": "₹699 Gold Membership fee (+18% GST) are deducted before payout",
+            "severity": "high",
+            "plain_english": "Junk fee: Mandatory membership disguised as a perk inflates your true APR past 115%."
+          },
+          {
+            "phrase": "Prepayment does not reduce total interest payable",
+            "severity": "high",
+            "plain_english": "Lock-in trap: Even if you repay early, you still pay every rupee of original interest."
+          }
+        ]
+      },
+      "amortization_schedule": [
+        {
+          "month": 1,
+          "emi_inr": 6966.67,
+          "principal_inr": 6666.67,
+          "interest_inr": 300.0,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 13333.33
+        },
+        {
+          "month": 2,
+          "emi_inr": 6966.67,
+          "principal_inr": 6666.67,
+          "interest_inr": 300.0,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 6666.67
+        },
+        {
+          "month": 3,
+          "emi_inr": 6966.67,
+          "principal_inr": 6666.67,
+          "interest_inr": 300.0,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 0.0
+        }
+      ]
+    },
+    {
+      "id": "FP-09",
+      "offer_name": "InstaMint Salary Advance Plus",
+      "lender_name": "InstaMint Fintech (via KuberPay NBFC)",
+      "category": "Instant Loan",
+      "is_fair_benchmark": false,
+      "recommended_safe_switch_id": "FP-03",
+      "advertised_headline": "12% Flat Rate | Built for Young Professionals",
+      "loan_terms": {
+        "principal_inr": 30000,
+        "tenure_months": 4,
+        "advertised_rate_pct": 12.0,
+        "rate_type": "flat",
+        "equivalent_reducing_rate_before_fees_pct": 19.05,
+        "subvented_interest_rate_pct": 0.0,
+        "display_monthly_emi_inr": 7800.0
+      },
+      "disbursal_cut_breakdown": {
+        "disbursal_mode": "deducted_from_principal",
+        "sanctioned_amount_inr": 30000,
+        "processing_fee_inr": 1500.0,
+        "platform_or_doc_fee_inr": 300,
+        "forced_insurance_inr": 999,
+        "membership_fee_inr": 0,
+        "gst_on_upfront_fees_inr": 503.82,
+        "foregone_cash_discount_inr": 0,
+        "total_upfront_deducted_inr": 3302.82,
+        "net_received_inr": 26697.18,
+        "disbursal_cut_pct": 11.01
+      },
+      "true_cost_metrics": {
+        "monthly_irr_pct": 6.54,
+        "true_nominal_apr_pct": 78.48,
+        "true_effective_apr_pct": 113.86,
+        "apr_deception_gap_pct": 66.48,
+        "total_gst_on_emi_interest_inr": 0.0,
+        "total_repayment_inr": 31200.0,
+        "total_cost_of_credit_inr": 4502.82,
+        "trap_score": 93,
+        "risk_tier": "Predatory Trap"
+      },
+      "simulators": {
+        "penalties": {
+          "bounce_charge_inr": 850,
+          "late_fee_inr": 450,
+          "penal_interest_monthly_pct": 5.0,
+          "penal_compounding": true
+        },
+        "miss_1_emi_6m_extra_cost_inr": 4664.24,
+        "minimum_due_pct": null,
+        "minimum_due_floor_inr": null,
+        "rollover_fee_per_15d_inr": 800,
+        "foreclosure": {
+          "lock_in_months": 2,
+          "foreclosure_fee_pct": 4.0,
+          "note": "Locked for 2 months, then 4% foreclosure charge."
+        }
+      },
+      "rbi_kfs_compliance": {
+        "checks": {
+          "apr_disclosed_upfront": false,
+          "cooling_off_period_included": true,
+          "non_compounding_penal_charges": false,
+          "rbi_registered_lender_named": true,
+          "no_forced_bundling": false
+        },
+        "score_out_of_5": 2,
+        "grade": "D"
+      },
+      "fine_print": {
+        "raw_terms_snippet": "12% p.a. flat interest. 5% processing fee, ₹300 verification charge, and ₹999 Health & EMI Protect bundle (+18% GST) deducted upfront. Failed auto-debit triggers ₹850 bounce charge plus 5% monthly compounding overdue interest.",
+        "highlighted_clauses": [
+          {
+            "phrase": "₹999 Health & EMI Protect bundle (+18% GST) deducted upfront",
+            "severity": "high",
+            "plain_english": "Bundled upsell: Cuts your payout by ₹3,303 upfront and pushes effective APR over 75%."
+          },
+          {
+            "phrase": "₹850 bounce charge plus 5% monthly compounding overdue interest",
+            "severity": "high",
+            "plain_english": "Steep penalty: One bounced auto-debit costs over ₹1,500+ once GST and compounding kick in."
+          }
+        ]
+      },
+      "amortization_schedule": [
+        {
+          "month": 1,
+          "emi_inr": 7800.0,
+          "principal_inr": 7500.0,
+          "interest_inr": 300.0,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 22500.0
+        },
+        {
+          "month": 2,
+          "emi_inr": 7800.0,
+          "principal_inr": 7500.0,
+          "interest_inr": 300.0,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 15000.0
+        },
+        {
+          "month": 3,
+          "emi_inr": 7800.0,
+          "principal_inr": 7500.0,
+          "interest_inr": 300.0,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 7500.0
+        },
+        {
+          "month": 4,
+          "emi_inr": 7800.0,
+          "principal_inr": 7500.0,
+          "interest_inr": 300.0,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 0.0
+        }
+      ]
+    },
+    {
+      "id": "FP-10",
+      "offer_name": "TurboLoan 24x7 Flexi Personal",
+      "lender_name": "TurboLoan Finance Ltd. (NBFC)",
+      "category": "Personal Loan",
+      "is_fair_benchmark": false,
+      "recommended_safe_switch_id": "FP-01",
+      "advertised_headline": "14% Flat Annual Rate | Instant ₹1 Lakh Disbursal",
+      "loan_terms": {
+        "principal_inr": 100000,
+        "tenure_months": 12,
+        "advertised_rate_pct": 14.0,
+        "rate_type": "flat",
+        "equivalent_reducing_rate_before_fees_pct": 24.91,
+        "subvented_interest_rate_pct": 0.0,
+        "display_monthly_emi_inr": 9500.0
+      },
+      "disbursal_cut_breakdown": {
+        "disbursal_mode": "deducted_from_principal",
+        "sanctioned_amount_inr": 100000,
+        "processing_fee_inr": 5000.0,
+        "platform_or_doc_fee_inr": 1000,
+        "forced_insurance_inr": 3500,
+        "membership_fee_inr": 0,
+        "gst_on_upfront_fees_inr": 1710.0,
+        "foregone_cash_discount_inr": 0,
+        "total_upfront_deducted_inr": 11210.0,
+        "net_received_inr": 88790.0,
+        "disbursal_cut_pct": 11.21
+      },
+      "true_cost_metrics": {
+        "monthly_irr_pct": 4.07,
+        "true_nominal_apr_pct": 48.86,
+        "true_effective_apr_pct": 61.43,
+        "apr_deception_gap_pct": 34.86,
+        "total_gst_on_emi_interest_inr": 0.0,
+        "total_repayment_inr": 114000.0,
+        "total_cost_of_credit_inr": 25210.0,
+        "trap_score": 100,
+        "risk_tier": "Predatory Trap"
+      },
+      "simulators": {
+        "penalties": {
+          "bounce_charge_inr": 700,
+          "late_fee_inr": 600,
+          "penal_interest_monthly_pct": 4.5,
+          "penal_compounding": true
+        },
+        "miss_1_emi_6m_extra_cost_inr": 4922.34,
+        "minimum_due_pct": null,
+        "minimum_due_floor_inr": null,
+        "rollover_fee_per_15d_inr": 0,
+        "foreclosure": {
+          "lock_in_months": 6,
+          "foreclosure_fee_pct": 5.0,
+          "note": "6-month lock-in; 5% + GST foreclosure penalty on balance."
+        }
+      },
+      "rbi_kfs_compliance": {
+        "checks": {
+          "apr_disclosed_upfront": false,
+          "cooling_off_period_included": false,
+          "non_compounding_penal_charges": false,
+          "rbi_registered_lender_named": true,
+          "no_forced_bundling": false
+        },
+        "score_out_of_5": 1,
+        "grade": "F"
+      },
+      "fine_print": {
+        "raw_terms_snippet": "14% p.a. flat interest for 12 months. 5% processing fee, ₹1,000 documentation fee, and ₹3,500 mandatory Loan Guard Insurance (+18% GST) deducted at disbursal. 6-month lock-in period applies; foreclosure thereafter carries a 5% + GST fee.",
+        "highlighted_clauses": [
+          {
+            "phrase": "14% p.a. flat interest for 12 months",
+            "severity": "medium",
+            "plain_english": "Hidden multiplier: 14% flat equals ~25% reducing before fees—and ~49% effective APR after fees!"
+          },
+          {
+            "phrase": "₹3,500 mandatory Loan Guard Insurance (+18% GST) deducted at disbursal",
+            "severity": "high",
+            "plain_english": "Heavy disbursal cut: You borrow ₹1,00,000 but only ₹88,790 lands in your bank."
+          },
+          {
+            "phrase": "6-month lock-in period applies; foreclosure thereafter carries a 5% + GST fee",
+            "severity": "high",
+            "plain_english": "Exit trap: Blocks early payoff during the highest-interest months and taxes you 5.9% to exit."
+          }
+        ]
+      },
+      "amortization_schedule": [
+        {
+          "month": 1,
+          "emi_inr": 9500.0,
+          "principal_inr": 8333.33,
+          "interest_inr": 1166.67,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 91666.67
+        },
+        {
+          "month": 2,
+          "emi_inr": 9500.0,
+          "principal_inr": 8333.33,
+          "interest_inr": 1166.67,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 83333.33
+        },
+        {
+          "month": 3,
+          "emi_inr": 9500.0,
+          "principal_inr": 8333.33,
+          "interest_inr": 1166.67,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 75000.0
+        },
+        {
+          "month": 4,
+          "emi_inr": 9500.0,
+          "principal_inr": 8333.33,
+          "interest_inr": 1166.67,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 66666.67
+        },
+        {
+          "month": 5,
+          "emi_inr": 9500.0,
+          "principal_inr": 8333.33,
+          "interest_inr": 1166.67,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 58333.33
+        },
+        {
+          "month": 6,
+          "emi_inr": 9500.0,
+          "principal_inr": 8333.33,
+          "interest_inr": 1166.67,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 50000.0
+        },
+        {
+          "month": 7,
+          "emi_inr": 9500.0,
+          "principal_inr": 8333.33,
+          "interest_inr": 1166.67,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 41666.67
+        },
+        {
+          "month": 8,
+          "emi_inr": 9500.0,
+          "principal_inr": 8333.33,
+          "interest_inr": 1166.67,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 33333.33
+        },
+        {
+          "month": 9,
+          "emi_inr": 9500.0,
+          "principal_inr": 8333.33,
+          "interest_inr": 1166.67,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 25000.0
+        },
+        {
+          "month": 10,
+          "emi_inr": 9500.0,
+          "principal_inr": 8333.33,
+          "interest_inr": 1166.67,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 16666.67
+        },
+        {
+          "month": 11,
+          "emi_inr": 9500.0,
+          "principal_inr": 8333.33,
+          "interest_inr": 1166.67,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 8333.33
+        },
+        {
+          "month": 12,
+          "emi_inr": 9500.0,
+          "principal_inr": 8333.33,
+          "interest_inr": 1166.67,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 0.0
+        }
+      ]
+    },
+    {
+      "id": "FP-11",
+      "offer_name": "PocketRocket 60-Day Emergency Cash",
+      "lender_name": "PocketRocket App (Unlicensed Aggregator)",
+      "category": "Instant Loan",
+      "is_fair_benchmark": false,
+      "recommended_safe_switch_id": "FP-03",
+      "advertised_headline": "0% Interest for First 7 Days! Instant ₹10,000",
+      "loan_terms": {
+        "principal_inr": 10000,
+        "tenure_months": 2,
+        "advertised_rate_pct": 24.0,
+        "rate_type": "flat",
+        "equivalent_reducing_rate_before_fees_pct": 31.86,
+        "subvented_interest_rate_pct": 0.0,
+        "display_monthly_emi_inr": 5200.0
+      },
+      "disbursal_cut_breakdown": {
+        "disbursal_mode": "deducted_from_principal",
+        "sanctioned_amount_inr": 10000,
+        "processing_fee_inr": 1000.0,
+        "platform_or_doc_fee_inr": 350,
+        "forced_insurance_inr": 250,
+        "membership_fee_inr": 0,
+        "gst_on_upfront_fees_inr": 288.0,
+        "foregone_cash_discount_inr": 0,
+        "total_upfront_deducted_inr": 1888.0,
+        "net_received_inr": 8112.0,
+        "disbursal_cut_pct": 18.88
+      },
+      "true_cost_metrics": {
+        "monthly_irr_pct": 18.29,
+        "true_nominal_apr_pct": 219.51,
+        "true_effective_apr_pct": 650.73,
+        "apr_deception_gap_pct": 195.51,
+        "total_gst_on_emi_interest_inr": 0.0,
+        "total_repayment_inr": 10400.0,
+        "total_cost_of_credit_inr": 2288.0,
+        "trap_score": 100,
+        "risk_tier": "Predatory Trap"
+      },
+      "simulators": {
+        "penalties": {
+          "bounce_charge_inr": 600,
+          "late_fee_inr": 500,
+          "penal_interest_monthly_pct": 15.0,
+          "penal_compounding": true
+        },
+        "miss_1_emi_6m_extra_cost_inr": 9354.94,
+        "minimum_due_pct": null,
+        "minimum_due_floor_inr": null,
+        "rollover_fee_per_15d_inr": 1000,
+        "foreclosure": {
+          "lock_in_months": 2,
+          "foreclosure_fee_pct": 6.0,
+          "note": "No interest rebate on early repayment."
+        }
+      },
+      "rbi_kfs_compliance": {
+        "checks": {
+          "apr_disclosed_upfront": false,
+          "cooling_off_period_included": false,
+          "non_compounding_penal_charges": false,
+          "rbi_registered_lender_named": false,
+          "no_forced_bundling": false
+        },
+        "score_out_of_5": 0,
+        "grade": "F"
+      },
+      "fine_print": {
+        "raw_terms_snippet": "Promotional 0% applies only if repaid within 7 days; otherwise 24% p.a. flat applies retroactively. 10% platform fee, ₹350 KYC charge, and ₹250 shield fee (+18% GST) are deducted upfront. Overdue accounts may be contacted via alternate numbers from device directory.",
+        "highlighted_clauses": [
+          {
+            "phrase": "10% platform fee, ₹350 KYC charge, and ₹250 shield fee (+18% GST) are deducted upfront",
+            "severity": "high",
+            "plain_english": "Extreme cut: Nearly 19% is deducted before you even touch the money."
+          },
+          {
+            "phrase": "contacted via alternate numbers from device directory",
+            "severity": "high",
+            "plain_english": "Illegal harassment clause: Threatens to call your friends and family if you miss a payment."
+          }
+        ]
+      },
+      "amortization_schedule": [
+        {
+          "month": 1,
+          "emi_inr": 5200.0,
+          "principal_inr": 5000.0,
+          "interest_inr": 200.0,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 5000.0
+        },
+        {
+          "month": 2,
+          "emi_inr": 5200.0,
+          "principal_inr": 5000.0,
+          "interest_inr": 200.0,
+          "gst_on_interest_inr": 0.0,
+          "closing_balance_inr": 0.0
+        }
+      ]
+    },
+    {
+      "id": "FP-12",
+      "offer_name": "ShopNow 0% No-Cost Smartphone EMI",
+      "lender_name": "ShopNow Pay + OmniCard Bank",
+      "category": "No-Cost EMI",
+      "is_fair_benchmark": false,
+      "recommended_safe_switch_id": "FP-05",
+      "advertised_headline": "0% No-Cost EMI for 6 Months! Pay Just ₹10,000/mo",
+      "loan_terms": {
+        "principal_inr": 60000,
+        "tenure_months": 6,
+        "advertised_rate_pct": 0.0,
+        "rate_type": "no_cost_emi",
+        "equivalent_reducing_rate_before_fees_pct": 16.0,
+        "subvented_interest_rate_pct": 16.0,
+        "display_monthly_emi_inr": 10000.0
+      },
+      "disbursal_cut_breakdown": {
+        "disbursal_mode": "billed_on_statement",
+        "sanctioned_amount_inr": 60000,
+        "processing_fee_inr": 499.0,
+        "platform_or_doc_fee_inr": 0,
+        "forced_insurance_inr": 0,
+        "membership_fee_inr": 0,
+        "gst_on_upfront_fees_inr": 89.82,
+        "foregone_cash_discount_inr": 3500,
+        "total_upfront_deducted_inr": 588.82,
+        "net_received_inr": 56500,
+        "disbursal_cut_pct": 5.83
+      },
+      "true_cost_metrics": {
+        "monthly_irr_pct": 2.29,
+        "true_nominal_apr_pct": 27.51,
+        "true_effective_apr_pct": 31.25,
+        "apr_deception_gap_pct": 27.51,
+        "total_gst_on_emi_interest_inr": 486.6,
+        "total_repayment_inr": 61075.42,
+        "total_cost_of_credit_inr": 4575.42,
+        "trap_score": 62,
+        "risk_tier": "High Risk / Misleading"
+      },
+      "simulators": {
+        "penalties": {
+          "bounce_charge_inr": 500,
+          "late_fee_inr": 700,
+          "penal_interest_monthly_pct": 3.5,
+          "penal_compounding": true
+        },
+        "miss_1_emi_6m_extra_cost_inr": 4121.21,
+        "minimum_due_pct": null,
+        "minimum_due_floor_inr": null,
+        "rollover_fee_per_15d_inr": 0,
+        "foreclosure": {
+          "lock_in_months": 0,
+          "foreclosure_fee_pct": 3.0,
+          "note": "3% + GST foreclosure fee; bank does not refund GST already billed."
+        }
+      },
+      "rbi_kfs_compliance": {
+        "checks": {
+          "apr_disclosed_upfront": false,
+          "cooling_off_period_included": false,
+          "non_compounding_penal_charges": false,
+          "rbi_registered_lender_named": true,
+          "no_forced_bundling": true
+        },
+        "score_out_of_5": 2,
+        "grade": "D"
+      },
+      "fine_print": {
+        "raw_terms_snippet": "No-Cost EMI is structured as an upfront merchant discount equal to 16% p.a. bank interest. Instant ₹3,500 cash/UPI discount is forfeited on EMI checkout. Bank levies ₹499 processing fee + 18% GST, plus 18% GST on the monthly interest portion of each EMI.",
+        "highlighted_clauses": [
+          {
+            "phrase": "Instant ₹3,500 cash/UPI discount is forfeited on EMI checkout",
+            "severity": "high",
+            "plain_english": "No-Cost Myth: Losing the ₹3,500 cash discount means you're effectively paying interest upfront."
+          },
+          {
+            "phrase": "18% GST on the monthly interest portion of each EMI",
+            "severity": "medium",
+            "plain_english": "Hidden tax: Even on a '0%' EMI, the bank charges 18% GST on the hidden 16% interest every month."
+          }
+        ]
+      },
+      "amortization_schedule": [
+        {
+          "month": 1,
+          "emi_inr": 10137.51,
+          "principal_inr": 9236.04,
+          "interest_inr": 763.96,
+          "gst_on_interest_inr": 137.51,
+          "closing_balance_inr": 48060.6
+        },
+        {
+          "month": 2,
+          "emi_inr": 10115.35,
+          "principal_inr": 9359.19,
+          "interest_inr": 640.81,
+          "gst_on_interest_inr": 115.35,
+          "closing_balance_inr": 38701.41
+        },
+        {
+          "month": 3,
+          "emi_inr": 10092.88,
+          "principal_inr": 9483.98,
+          "interest_inr": 516.02,
+          "gst_on_interest_inr": 92.88,
+          "closing_balance_inr": 29217.43
+        },
+        {
+          "month": 4,
+          "emi_inr": 10070.12,
+          "principal_inr": 9610.43,
+          "interest_inr": 389.57,
+          "gst_on_interest_inr": 70.12,
+          "closing_balance_inr": 19606.99
+        },
+        {
+          "month": 5,
+          "emi_inr": 10047.06,
+          "principal_inr": 9738.57,
+          "interest_inr": 261.43,
+          "gst_on_interest_inr": 47.06,
+          "closing_balance_inr": 9868.42
+        },
+        {
+          "month": 6,
+          "emi_inr": 10023.68,
+          "principal_inr": 9868.42,
+          "interest_inr": 131.58,
+          "gst_on_interest_inr": 23.68,
+          "closing_balance_inr": 0.0
+        }
+      ]
+    },
+    {
+      "id": "FP-13",
+      "offer_name": "ZipPay Later 3-Split BNPL",
+      "lender_name": "ZipPay Consumer FinTech",
+      "category": "BNPL / Consumer EMI",
+      "is_fair_benchmark": false,
+      "recommended_safe_switch_id": "FP-05",
+      "advertised_headline": "Split in 3 at 0% Interest! Shop Now, Pay Later",
+      "loan_terms": {
+        "principal_inr": 15000,
+        "tenure_months": 3,
+        "advertised_rate_pct": 0.0,
+        "rate_type": "no_cost_emi",
+        "equivalent_reducing_rate_before_fees_pct": 18.0,
+        "subvented_interest_rate_pct": 18.0,
+        "display_monthly_emi_inr": 5000.0
+      },
+      "disbursal_cut_breakdown": {
+        "disbursal_mode": "billed_on_statement",
+        "sanctioned_amount_inr": 15000,
+        "processing_fee_inr": 450.0,
+        "platform_or_doc_fee_inr": 199,
+        "forced_insurance_inr": 0,
+        "membership_fee_inr": 0,
+        "gst_on_upfront_fees_inr": 116.82,
+        "foregone_cash_discount_inr": 600,
+        "total_upfront_deducted_inr": 765.82,
+        "net_received_inr": 14400,
+        "disbursal_cut_pct": 4.0
+      },
+      "true_cost_metrics": {
+        "monthly_irr_pct": 5.07,
+        "true_nominal_apr_pct": 60.84,
+        "true_effective_apr_pct": 81.03,
+        "apr_deception_gap_pct": 60.84,
+        "total_gst_on_emi_interest_inr": 79.01,
+        "total_repayment_inr": 15844.83,
+        "total_cost_of_credit_inr": 1444.83,
+        "trap_score": 84,
+        "risk_tier": "Predatory Trap"
+      },
+      "simulators": {
+        "penalties": {
+          "bounce_charge_inr": 450,
+          "late_fee_inr": 500,
+          "penal_interest_monthly_pct": 4.0,
+          "penal_compounding": true
+        },
+        "miss_1_emi_6m_extra_cost_inr": 2686.38,
+        "minimum_due_pct": null,
+        "minimum_due_floor_inr": null,
+        "rollover_fee_per_15d_inr": 400,
+        "foreclosure": {
+          "lock_in_months": 0,
+          "foreclosure_fee_pct": 2.0,
+          "note": "2% closure fee; convenience fee is non-refundable."
+        }
+      },
+      "rbi_kfs_compliance": {
+        "checks": {
+          "apr_disclosed_upfront": false,
+          "cooling_off_period_included": false,
+          "non_compounding_penal_charges": false,
+          "rbi_registered_lender_named": true,
+          "no_forced_bundling": true
+        },
+        "score_out_of_5": 2,
+        "grade": "D"
+      },
+      "fine_print": {
+        "raw_terms_snippet": "0% interest split over 3 months. A 3% convenience fee and ₹199 activation fee (+18% GST) apply on first bill. Cashback voucher of ₹600 is ineligible on BNPL. Missed installments trigger ₹500 late fee plus 36%-48% annualized compounding rollover interest.",
+        "highlighted_clauses": [
+          {
+            "phrase": "3% convenience fee and ₹199 activation fee (+18% GST)",
+            "severity": "high",
+            "plain_english": "Fee disguise: Calling interest a 'convenience fee' on a 3-month split creates a 50%+ APR."
+          },
+          {
+            "phrase": "₹500 late fee plus 36%-48% annualized compounding rollover interest",
+            "severity": "high",
+            "plain_english": "BNPL cliff: One missed split converts your '0%' purchase into expensive revolving debt."
+          }
+        ]
+      },
+      "amortization_schedule": [
+        {
+          "month": 1,
+          "emi_inr": 5039.31,
+          "principal_inr": 4781.58,
+          "interest_inr": 218.42,
+          "gst_on_interest_inr": 39.31,
+          "closing_balance_inr": 9779.42
+        },
+        {
+          "month": 2,
+          "emi_inr": 5026.4,
+          "principal_inr": 4853.31,
+          "interest_inr": 146.69,
+          "gst_on_interest_inr": 26.4,
+          "closing_balance_inr": 4926.11
+        },
+        {
+          "month": 3,
+          "emi_inr": 5013.3,
+          "principal_inr": 4926.11,
+          "interest_inr": 73.89,
+          "gst_on_interest_inr": 13.3,
+          "closing_balance_inr": 0.0
+        }
+      ]
+    },
+    {
+      "id": "FP-14",
+      "offer_name": "MegaMart Festival 0% Laptop EMI",
+      "lender_name": "MegaMart Retail + CrestBank",
+      "category": "No-Cost EMI",
+      "is_fair_benchmark": false,
+      "recommended_safe_switch_id": "FP-04",
+      "advertised_headline": "0% Festival EMI on Laptops — 9 Easy Months",
+      "loan_terms": {
+        "principal_inr": 80000,
+        "tenure_months": 9,
+        "advertised_rate_pct": 0.0,
+        "rate_type": "no_cost_emi",
+        "equivalent_reducing_rate_before_fees_pct": 15.0,
+        "subvented_interest_rate_pct": 15.0,
+        "display_monthly_emi_inr": 8888.89
+      },
+      "disbursal_cut_breakdown": {
+        "disbursal_mode": "billed_on_statement",
+        "sanctioned_amount_inr": 80000,
+        "processing_fee_inr": 999.0,
+        "platform_or_doc_fee_inr": 0,
+        "forced_insurance_inr": 0,
+        "membership_fee_inr": 0,
+        "gst_on_upfront_fees_inr": 179.82,
+        "foregone_cash_discount_inr": 5000,
+        "total_upfront_deducted_inr": 1178.82,
+        "net_received_inr": 75000,
+        "disbursal_cut_pct": 6.25
+      },
+      "true_cost_metrics": {
+        "monthly_irr_pct": 1.86,
+        "true_nominal_apr_pct": 22.33,
+        "true_effective_apr_pct": 24.76,
+        "apr_deception_gap_pct": 22.33,
+        "total_gst_on_emi_interest_inr": 860.24,
+        "total_repayment_inr": 82039.07,
+        "total_cost_of_credit_inr": 7039.07,
+        "trap_score": 55,
+        "risk_tier": "High Risk / Misleading"
+      },
+      "simulators": {
+        "penalties": {
+          "bounce_charge_inr": 550,
+          "late_fee_inr": 800,
+          "penal_interest_monthly_pct": 3.5,
+          "penal_compounding": true
+        },
+        "miss_1_emi_6m_extra_cost_inr": 3997.63,
+        "minimum_due_pct": null,
+        "minimum_due_floor_inr": null,
+        "rollover_fee_per_15d_inr": 0,
+        "foreclosure": {
+          "lock_in_months": 3,
+          "foreclosure_fee_pct": 4.0,
+          "note": "3-month lock-in + 4% foreclosure fee on remaining balance."
+        }
+      },
+      "rbi_kfs_compliance": {
+        "checks": {
+          "apr_disclosed_upfront": false,
+          "cooling_off_period_included": false,
+          "non_compounding_penal_charges": false,
+          "rbi_registered_lender_named": true,
+          "no_forced_bundling": true
+        },
+        "score_out_of_5": 2,
+        "grade": "D"
+      },
+      "fine_print": {
+        "raw_terms_snippet": "0% No-Cost EMI over 9 months. Customers selecting EMI forfeit the ₹5,000 Festival Instant Discount. Processing fee ₹999 + GST billed upfront, plus 18% GST on the 15% p.a. subvented interest each month. Foreclosure carries a 4% penalty.",
+        "highlighted_clauses": [
+          {
+            "phrase": "forfeit the ₹5,000 Festival Instant Discount",
+            "severity": "high",
+            "plain_english": "Hidden cost: You pay ₹5,000 more for the exact same laptop just to get '0% EMI'."
+          },
+          {
+            "phrase": "Foreclosure carries a 4% penalty",
+            "severity": "medium",
+            "plain_english": "Early-exit penalty: Trying to pay off the laptop early actually costs you extra."
+          }
+        ]
+      },
+      "amortization_schedule": [
+        {
+          "month": 1,
+          "emi_inr": 9058.14,
+          "principal_inr": 7948.63,
+          "interest_inr": 940.26,
+          "gst_on_interest_inr": 169.25,
+          "closing_balance_inr": 67272.22
+        },
+        {
+          "month": 2,
+          "emi_inr": 9040.25,
+          "principal_inr": 8047.99,
+          "interest_inr": 840.9,
+          "gst_on_interest_inr": 151.36,
+          "closing_balance_inr": 59224.23
+        },
+        {
+          "month": 3,
+          "emi_inr": 9022.14,
+          "principal_inr": 8148.59,
+          "interest_inr": 740.3,
+          "gst_on_interest_inr": 133.25,
+          "closing_balance_inr": 51075.64
+        },
+        {
+          "month": 4,
+          "emi_inr": 9003.81,
+          "principal_inr": 8250.44,
+          "interest_inr": 638.45,
+          "gst_on_interest_inr": 114.92,
+          "closing_balance_inr": 42825.2
+        },
+        {
+          "month": 5,
+          "emi_inr": 8985.25,
+          "principal_inr": 8353.57,
+          "interest_inr": 535.32,
+          "gst_on_interest_inr": 96.36,
+          "closing_balance_inr": 34471.63
+        },
+        {
+          "month": 6,
+          "emi_inr": 8966.45,
+          "principal_inr": 8457.99,
+          "interest_inr": 430.9,
+          "gst_on_interest_inr": 77.56,
+          "closing_balance_inr": 26013.63
+        },
+        {
+          "month": 7,
+          "emi_inr": 8947.42,
+          "principal_inr": 8563.72,
+          "interest_inr": 325.17,
+          "gst_on_interest_inr": 58.53,
+          "closing_balance_inr": 17449.91
+        },
+        {
+          "month": 8,
+          "emi_inr": 8928.15,
+          "principal_inr": 8670.76,
+          "interest_inr": 218.12,
+          "gst_on_interest_inr": 39.26,
+          "closing_balance_inr": 8779.15
+        },
+        {
+          "month": 9,
+          "emi_inr": 8908.64,
+          "principal_inr": 8779.15,
+          "interest_inr": 109.74,
+          "gst_on_interest_inr": 19.75,
+          "closing_balance_inr": 0.0
+        }
+      ]
+    },
+    {
+      "id": "FP-15",
+      "offer_name": "FlexiCart Travel Now, Pay Later",
+      "lender_name": "FlexiCart FinServe",
+      "category": "BNPL / Consumer EMI",
+      "is_fair_benchmark": false,
+      "recommended_safe_switch_id": "FP-04",
+      "advertised_headline": "Fly Today! Low 18% Flat Travel EMI",
+      "loan_terms": {
+        "principal_inr": 40000,
+        "tenure_months": 6,
+        "advertised_rate_pct": 18.0,
+        "rate_type": "flat",
+        "equivalent_reducing_rate_before_fees_pct": 30.23,
+        "subvented_interest_rate_pct": 0.0,
+        "display_monthly_emi_inr": 7266.67
+      },
+      "disbursal_cut_breakdown": {
+        "disbursal_mode": "billed_on_statement",
+        "sanctioned_amount_inr": 40000,
+        "processing_fee_inr": 1600.0,
+        "platform_or_doc_fee_inr": 250,
+        "forced_insurance_inr": 650,
+        "membership_fee_inr": 0,
+        "gst_on_upfront_fees_inr": 450.0,
+        "foregone_cash_discount_inr": 0,
+        "total_upfront_deducted_inr": 2950.0,
+        "net_received_inr": 40000,
+        "disbursal_cut_pct": 0.0
+      },
+      "true_cost_metrics": {
+        "monthly_irr_pct": 5.2,
+        "true_nominal_apr_pct": 62.38,
+        "true_effective_apr_pct": 83.69,
+        "apr_deception_gap_pct": 44.38,
+        "total_gst_on_emi_interest_inr": 648.0,
+        "total_repayment_inr": 47198.02,
+        "total_cost_of_credit_inr": 7198.02,
+        "trap_score": 78,
+        "risk_tier": "Predatory Trap"
+      },
+      "simulators": {
+        "penalties": {
+          "bounce_charge_inr": 600,
+          "late_fee_inr": 500,
+          "penal_interest_monthly_pct": 4.0,
+          "penal_compounding": true
+        },
+        "miss_1_emi_6m_extra_cost_inr": 3573.02,
+        "minimum_due_pct": null,
+        "minimum_due_floor_inr": null,
+        "rollover_fee_per_15d_inr": 0,
+        "foreclosure": {
+          "lock_in_months": 2,
+          "foreclosure_fee_pct": 4.5,
+          "note": "4.5% foreclosure fee after 2 months."
+        }
+      },
+      "rbi_kfs_compliance": {
+        "checks": {
+          "apr_disclosed_upfront": false,
+          "cooling_off_period_included": false,
+          "non_compounding_penal_charges": false,
+          "rbi_registered_lender_named": true,
+          "no_forced_bundling": false
+        },
+        "score_out_of_5": 1,
+        "grade": "F"
+      },
+      "fine_print": {
+        "raw_terms_snippet": "18% p.a. flat rate. 4% processing fee, ₹250 convenience fee, and ₹650 Travel Protection add-on (+18% GST) added to first EMI. 18% GST applies on interest. Auto-debit bounce incurs ₹600 + 4% monthly compounding late interest.",
+        "highlighted_clauses": [
+          {
+            "phrase": "₹650 Travel Protection add-on (+18% GST) added to first EMI",
+            "severity": "medium",
+            "plain_english": "Sneaky add-on: Automatically bundled insurance inflates your first month's bill."
+          },
+          {
+            "phrase": "18% p.a. flat rate",
+            "severity": "high",
+            "plain_english": "Flat-rate trap: Combined with 4% fees and GST, your real borrowing cost exceeds 65% APR."
+          }
+        ]
+      },
+      "amortization_schedule": [
+        {
+          "month": 1,
+          "emi_inr": 7374.67,
+          "principal_inr": 6666.67,
+          "interest_inr": 600.0,
+          "gst_on_interest_inr": 108.0,
+          "closing_balance_inr": 33333.33
+        },
+        {
+          "month": 2,
+          "emi_inr": 7374.67,
+          "principal_inr": 6666.67,
+          "interest_inr": 600.0,
+          "gst_on_interest_inr": 108.0,
+          "closing_balance_inr": 26666.67
+        },
+        {
+          "month": 3,
+          "emi_inr": 7374.67,
+          "principal_inr": 6666.67,
+          "interest_inr": 600.0,
+          "gst_on_interest_inr": 108.0,
+          "closing_balance_inr": 20000.0
+        },
+        {
+          "month": 4,
+          "emi_inr": 7374.67,
+          "principal_inr": 6666.67,
+          "interest_inr": 600.0,
+          "gst_on_interest_inr": 108.0,
+          "closing_balance_inr": 13333.33
+        },
+        {
+          "month": 5,
+          "emi_inr": 7374.67,
+          "principal_inr": 6666.67,
+          "interest_inr": 600.0,
+          "gst_on_interest_inr": 108.0,
+          "closing_balance_inr": 6666.67
+        },
+        {
+          "month": 6,
+          "emi_inr": 7374.67,
+          "principal_inr": 6666.67,
+          "interest_inr": 600.0,
+          "gst_on_interest_inr": 108.0,
+          "closing_balance_inr": 0.0
+        }
+      ]
+    },
+    {
+      "id": "FP-16",
+      "offer_name": "AppliancePlus Zero-Down EMI",
+      "lender_name": "AppliancePlus Consumer Finance",
+      "category": "No-Cost EMI",
+      "is_fair_benchmark": false,
+      "recommended_safe_switch_id": "FP-05",
+      "advertised_headline": "₹0 Down Payment | 0% Interest for 6 Months",
+      "loan_terms": {
+        "principal_inr": 30000,
+        "tenure_months": 6,
+        "advertised_rate_pct": 0.0,
+        "rate_type": "no_cost_emi",
+        "equivalent_reducing_rate_before_fees_pct": 16.5,
+        "subvented_interest_rate_pct": 16.5,
+        "display_monthly_emi_inr": 5000.0
+      },
+      "disbursal_cut_breakdown": {
+        "disbursal_mode": "billed_on_statement",
+        "sanctioned_amount_inr": 30000,
+        "processing_fee_inr": 799.0,
+        "platform_or_doc_fee_inr": 250,
+        "forced_insurance_inr": 499,
+        "membership_fee_inr": 0,
+        "gst_on_upfront_fees_inr": 278.64,
+        "foregone_cash_discount_inr": 1800,
+        "total_upfront_deducted_inr": 1826.64,
+        "net_received_inr": 28200,
+        "disbursal_cut_pct": 6.0
+      },
+      "true_cost_metrics": {
+        "monthly_irr_pct": 3.99,
+        "true_nominal_apr_pct": 47.9,
+        "true_effective_apr_pct": 59.96,
+        "apr_deception_gap_pct": 47.9,
+        "total_gst_on_emi_interest_inr": 250.63,
+        "total_repayment_inr": 32077.27,
+        "total_cost_of_credit_inr": 3877.27,
+        "trap_score": 82,
+        "risk_tier": "Predatory Trap"
+      },
+      "simulators": {
+        "penalties": {
+          "bounce_charge_inr": 650,
+          "late_fee_inr": 450,
+          "penal_interest_monthly_pct": 3.5,
+          "penal_compounding": true
+        },
+        "miss_1_emi_6m_extra_cost_inr": 2650.61,
+        "minimum_due_pct": null,
+        "minimum_due_floor_inr": null,
+        "rollover_fee_per_15d_inr": 0,
+        "foreclosure": {
+          "lock_in_months": 3,
+          "foreclosure_fee_pct": 4.0,
+          "note": "Locked for 3 months; 4% fee thereafter."
+        }
+      },
+      "rbi_kfs_compliance": {
+        "checks": {
+          "apr_disclosed_upfront": false,
+          "cooling_off_period_included": false,
+          "non_compounding_penal_charges": false,
+          "rbi_registered_lender_named": true,
+          "no_forced_bundling": false
+        },
+        "score_out_of_5": 1,
+        "grade": "F"
+      },
+      "fine_print": {
+        "raw_terms_snippet": "0% interest EMI. ₹799 file charge, ₹250 e-mandate setup fee, and ₹499 mandatory Extended Appliance Shield (+18% GST) billed in Month 1. Store ₹1,800 cash discount is waived on zero-down plans.",
+        "highlighted_clauses": [
+          {
+            "phrase": "₹799 file charge, ₹250 e-mandate setup fee, and ₹499 mandatory Extended Appliance Shield",
+            "severity": "high",
+            "plain_english": "Fee stacking: ₹1,827 in upfront fees + ₹1,800 lost discount turns '0% EMI' into a 45%+ APR."
+          }
+        ]
+      },
+      "amortization_schedule": [
+        {
+          "month": 1,
+          "emi_inr": 5070.8,
+          "principal_inr": 4606.65,
+          "interest_inr": 393.35,
+          "gst_on_interest_inr": 70.8,
+          "closing_balance_inr": 24000.95
+        },
+        {
+          "month": 2,
+          "emi_inr": 5059.4,
+          "principal_inr": 4669.99,
+          "interest_inr": 330.01,
+          "gst_on_interest_inr": 59.4,
+          "closing_balance_inr": 19330.96
+        },
+        {
+          "month": 3,
+          "emi_inr": 5047.84,
+          "principal_inr": 4734.2,
+          "interest_inr": 265.8,
+          "gst_on_interest_inr": 47.84,
+          "closing_balance_inr": 14596.76
+        },
+        {
+          "month": 4,
+          "emi_inr": 5036.13,
+          "principal_inr": 4799.29,
+          "interest_inr": 200.71,
+          "gst_on_interest_inr": 36.13,
+          "closing_balance_inr": 9797.47
+        },
+        {
+          "month": 5,
+          "emi_inr": 5024.25,
+          "principal_inr": 4865.28,
+          "interest_inr": 134.72,
+          "gst_on_interest_inr": 24.25,
+          "closing_balance_inr": 4932.18
+        },
+        {
+          "month": 6,
+          "emi_inr": 5012.21,
+          "principal_inr": 4932.18,
+          "interest_inr": 67.82,
+          "gst_on_interest_inr": 12.21,
+          "closing_balance_inr": 0.0
+        }
+      ]
+    },
+    {
+      "id": "FP-17",
+      "offer_name": "ApexGold Credit Card (Minimum-Due Trap)",
+      "lender_name": "ApexGold Bank Cards",
+      "category": "Credit Card Revolving",
+      "is_fair_benchmark": false,
+      "recommended_safe_switch_id": "FP-04",
+      "advertised_headline": "Pay Just 5% Minimum Due! Keep Your Card Active",
+      "loan_terms": {
+        "principal_inr": 25000,
+        "tenure_months": 12,
+        "advertised_rate_pct": 42.0,
+        "rate_type": "revolving_card",
+        "equivalent_reducing_rate_before_fees_pct": 42.0,
+        "subvented_interest_rate_pct": 0.0,
+        "display_monthly_emi_inr": 2587.1
+      },
+      "disbursal_cut_breakdown": {
+        "disbursal_mode": "billed_on_statement",
+        "sanctioned_amount_inr": 25000,
+        "processing_fee_inr": 0.0,
+        "platform_or_doc_fee_inr": 0,
+        "forced_insurance_inr": 0,
+        "membership_fee_inr": 0,
+        "gst_on_upfront_fees_inr": 0.0,
+        "foregone_cash_discount_inr": 0,
+        "total_upfront_deducted_inr": 0.0,
+        "net_received_inr": 25000,
+        "disbursal_cut_pct": 0.0
+      },
+      "true_cost_metrics": {
+        "monthly_irr_pct": 4.13,
+        "true_nominal_apr_pct": 49.56,
+        "true_effective_apr_pct": 62.52,
+        "apr_deception_gap_pct": 7.56,
+        "total_gst_on_emi_interest_inr": 1088.14,
+        "total_repayment_inr": 32133.33,
+        "total_cost_of_credit_inr": 7133.33,
+        "trap_score": 52,
+        "risk_tier": "High Risk / Misleading"
+      },
+      "simulators": {
+        "penalties": {
+          "bounce_charge_inr": 500,
+          "late_fee_inr": 1100,
+          "penal_interest_monthly_pct": 3.5,
+          "penal_compounding": true
+        },
+        "miss_1_emi_6m_extra_cost_inr": 2587.87,
+        "minimum_due_pct": 5.0,
+        "minimum_due_floor_inr": 500,
+        "rollover_fee_per_15d_inr": 0,
+        "foreclosure": {
+          "lock_in_months": 0,
+          "foreclosure_fee_pct": 0.0,
+          "note": "No foreclosure fee, but interest accrues daily until full statement balance hits ₹0."
+        }
+      },
+      "rbi_kfs_compliance": {
+        "checks": {
+          "apr_disclosed_upfront": true,
+          "cooling_off_period_included": false,
+          "non_compounding_penal_charges": false,
+          "rbi_registered_lender_named": true,
+          "no_forced_bundling": true
+        },
+        "score_out_of_5": 3,
+        "grade": "C"
+      },
+      "fine_print": {
+        "raw_terms_snippet": "Paying only the 5% Minimum Amount Due avoids late fees but forfeits the interest-free grace period on both existing and all new purchases. Finance charges accrue at 3.5% per month (42% p.a. + 18% GST), compounding monthly.",
+        "highlighted_clauses": [
+          {
+            "phrase": "forfeits the interest-free grace period on both existing and all new purchases",
+            "severity": "high",
+            "plain_english": "Revolving trap: Every new coffee or grocery swipe starts accruing 42% + GST interest from Day 1."
+          },
+          {
+            "phrase": "3.5% per month (42% p.a. + 18% GST), compounding monthly",
+            "severity": "high",
+            "plain_english": "Snowball alert: Paying only 5% minimum due takes years to clear and costs more in interest than the purchase."
+          }
+        ]
+      },
+      "amortization_schedule": [
+        {
+          "month": 1,
+          "emi_inr": 2744.6,
+          "principal_inr": 1712.1,
+          "interest_inr": 875.0,
+          "gst_on_interest_inr": 157.5,
+          "closing_balance_inr": 23287.9
+        },
+        {
+          "month": 2,
+          "emi_inr": 2733.81,
+          "principal_inr": 1772.02,
+          "interest_inr": 815.08,
+          "gst_on_interest_inr": 146.71,
+          "closing_balance_inr": 21515.88
+        },
+        {
+          "month": 3,
+          "emi_inr": 2722.65,
+          "principal_inr": 1834.04,
+          "interest_inr": 753.06,
+          "gst_on_interest_inr": 135.55,
+          "closing_balance_inr": 19681.84
+        },
+        {
+          "month": 4,
+          "emi_inr": 2711.09,
+          "principal_inr": 1898.23,
+          "interest_inr": 688.86,
+          "gst_on_interest_inr": 124.0,
+          "closing_balance_inr": 17783.6
+        },
+        {
+          "month": 5,
+          "emi_inr": 2699.14,
+          "principal_inr": 1964.67,
+          "interest_inr": 622.43,
+          "gst_on_interest_inr": 112.04,
+          "closing_balance_inr": 15818.93
+        },
+        {
+          "month": 6,
+          "emi_inr": 2686.76,
+          "principal_inr": 2033.44,
+          "interest_inr": 553.66,
+          "gst_on_interest_inr": 99.66,
+          "closing_balance_inr": 13785.49
+        },
+        {
+          "month": 7,
+          "emi_inr": 2673.95,
+          "principal_inr": 2104.61,
+          "interest_inr": 482.49,
+          "gst_on_interest_inr": 86.85,
+          "closing_balance_inr": 11680.89
+        },
+        {
+          "month": 8,
+          "emi_inr": 2660.69,
+          "principal_inr": 2178.27,
+          "interest_inr": 408.83,
+          "gst_on_interest_inr": 73.59,
+          "closing_balance_inr": 9502.62
+        },
+        {
+          "month": 9,
+          "emi_inr": 2646.97,
+          "principal_inr": 2254.51,
+          "interest_inr": 332.59,
+          "gst_on_interest_inr": 59.87,
+          "closing_balance_inr": 7248.11
+        },
+        {
+          "month": 10,
+          "emi_inr": 2632.76,
+          "principal_inr": 2333.41,
+          "interest_inr": 253.68,
+          "gst_on_interest_inr": 45.66,
+          "closing_balance_inr": 4914.7
+        },
+        {
+          "month": 11,
+          "emi_inr": 2618.06,
+          "principal_inr": 2415.08,
+          "interest_inr": 172.01,
+          "gst_on_interest_inr": 30.96,
+          "closing_balance_inr": 2499.61
+        },
+        {
+          "month": 12,
+          "emi_inr": 2602.85,
+          "principal_inr": 2499.61,
+          "interest_inr": 87.49,
+          "gst_on_interest_inr": 15.75,
+          "closing_balance_inr": 0.0
+        }
+      ]
+    },
+    {
+      "id": "FP-18",
+      "offer_name": "LuxeLife Card Instant Cash-on-Card",
+      "lender_name": "LuxeLife Financial Services",
+      "category": "Credit Card EMI",
+      "is_fair_benchmark": false,
+      "recommended_safe_switch_id": "FP-02",
+      "advertised_headline": "Pre-Approved Cash-on-Card at 1.35% Monthly Flat!",
+      "loan_terms": {
+        "principal_inr": 50000,
+        "tenure_months": 12,
+        "advertised_rate_pct": 16.2,
+        "rate_type": "flat",
+        "equivalent_reducing_rate_before_fees_pct": 28.67,
+        "subvented_interest_rate_pct": 0.0,
+        "display_monthly_emi_inr": 4841.67
+      },
+      "disbursal_cut_breakdown": {
+        "disbursal_mode": "billed_on_statement",
+        "sanctioned_amount_inr": 50000,
+        "processing_fee_inr": 1250.0,
+        "platform_or_doc_fee_inr": 499,
+        "forced_insurance_inr": 0,
+        "membership_fee_inr": 0,
+        "gst_on_upfront_fees_inr": 314.82,
+        "foregone_cash_discount_inr": 0,
+        "total_upfront_deducted_inr": 2063.82,
+        "net_received_inr": 50000,
+        "disbursal_cut_pct": 0.0
+      },
+      "true_cost_metrics": {
+        "monthly_irr_pct": 3.48,
+        "true_nominal_apr_pct": 41.81,
+        "true_effective_apr_pct": 50.83,
+        "apr_deception_gap_pct": 25.61,
+        "total_gst_on_emi_interest_inr": 1458.0,
+        "total_repayment_inr": 61621.86,
+        "total_cost_of_credit_inr": 11621.86,
+        "trap_score": 64,
+        "risk_tier": "High Risk / Misleading"
+      },
+      "simulators": {
+        "penalties": {
+          "bounce_charge_inr": 600,
+          "late_fee_inr": 950,
+          "penal_interest_monthly_pct": 3.75,
+          "penal_compounding": true
+        },
+        "miss_1_emi_6m_extra_cost_inr": 3241.17,
+        "minimum_due_pct": null,
+        "minimum_due_floor_inr": null,
+        "rollover_fee_per_15d_inr": 0,
+        "foreclosure": {
+          "lock_in_months": 6,
+          "foreclosure_fee_pct": 4.0,
+          "note": "6-month lock-in + 4% foreclosure fee on remaining principal."
+        }
+      },
+      "rbi_kfs_compliance": {
+        "checks": {
+          "apr_disclosed_upfront": false,
+          "cooling_off_period_included": false,
+          "non_compounding_penal_charges": false,
+          "rbi_registered_lender_named": true,
+          "no_forced_bundling": true
+        },
+        "score_out_of_5": 2,
+        "grade": "D"
+      },
+      "fine_print": {
+        "raw_terms_snippet": "1.35% per month flat rate over 12 months. 2.5% cash conversion fee and ₹499 processing charge (+18% GST) billed in Statement 1. 18% GST applies to monthly interest. Early closure locked for 6 months with 4% penalty.",
+        "highlighted_clauses": [
+          {
+            "phrase": "1.35% per month flat rate over 12 months",
+            "severity": "high",
+            "plain_english": "Rate masking: '1.35% monthly flat' sounds tiny, but with GST and fees it is a ~44%+ effective APR."
+          },
+          {
+            "phrase": "Early closure locked for 6 months with 4% penalty",
+            "severity": "medium",
+            "plain_english": "Exit barrier: Prevents you from refinancing into a cheaper bank loan quickly."
+          }
+        ]
+      },
+      "amortization_schedule": [
+        {
+          "month": 1,
+          "emi_inr": 4963.17,
+          "principal_inr": 4166.67,
+          "interest_inr": 675.0,
+          "gst_on_interest_inr": 121.5,
+          "closing_balance_inr": 45833.33
+        },
+        {
+          "month": 2,
+          "emi_inr": 4963.17,
+          "principal_inr": 4166.67,
+          "interest_inr": 675.0,
+          "gst_on_interest_inr": 121.5,
+          "closing_balance_inr": 41666.67
+        },
+        {
+          "month": 3,
+          "emi_inr": 4963.17,
+          "principal_inr": 4166.67,
+          "interest_inr": 675.0,
+          "gst_on_interest_inr": 121.5,
+          "closing_balance_inr": 37500.0
+        },
+        {
+          "month": 4,
+          "emi_inr": 4963.17,
+          "principal_inr": 4166.67,
+          "interest_inr": 675.0,
+          "gst_on_interest_inr": 121.5,
+          "closing_balance_inr": 33333.33
+        },
+        {
+          "month": 5,
+          "emi_inr": 4963.17,
+          "principal_inr": 4166.67,
+          "interest_inr": 675.0,
+          "gst_on_interest_inr": 121.5,
+          "closing_balance_inr": 29166.67
+        },
+        {
+          "month": 6,
+          "emi_inr": 4963.17,
+          "principal_inr": 4166.67,
+          "interest_inr": 675.0,
+          "gst_on_interest_inr": 121.5,
+          "closing_balance_inr": 25000.0
+        },
+        {
+          "month": 7,
+          "emi_inr": 4963.17,
+          "principal_inr": 4166.67,
+          "interest_inr": 675.0,
+          "gst_on_interest_inr": 121.5,
+          "closing_balance_inr": 20833.33
+        },
+        {
+          "month": 8,
+          "emi_inr": 4963.17,
+          "principal_inr": 4166.67,
+          "interest_inr": 675.0,
+          "gst_on_interest_inr": 121.5,
+          "closing_balance_inr": 16666.67
+        },
+        {
+          "month": 9,
+          "emi_inr": 4963.17,
+          "principal_inr": 4166.67,
+          "interest_inr": 675.0,
+          "gst_on_interest_inr": 121.5,
+          "closing_balance_inr": 12500.0
+        },
+        {
+          "month": 10,
+          "emi_inr": 4963.17,
+          "principal_inr": 4166.67,
+          "interest_inr": 675.0,
+          "gst_on_interest_inr": 121.5,
+          "closing_balance_inr": 8333.33
+        },
+        {
+          "month": 11,
+          "emi_inr": 4963.17,
+          "principal_inr": 4166.67,
+          "interest_inr": 675.0,
+          "gst_on_interest_inr": 121.5,
+          "closing_balance_inr": 4166.67
+        },
+        {
+          "month": 12,
+          "emi_inr": 4963.17,
+          "principal_inr": 4166.67,
+          "interest_inr": 675.0,
+          "gst_on_interest_inr": 121.5,
+          "closing_balance_inr": 0.0
+        }
+      ]
+    },
+    {
+      "id": "FP-19",
+      "offer_name": "VelocityCard Jumbo 18M EMI",
+      "lender_name": "Velocity Bank Cards",
+      "category": "Credit Card EMI",
+      "is_fair_benchmark": false,
+      "recommended_safe_switch_id": "FP-01",
+      "advertised_headline": "11.9% Flat Rate! Upgrade Your Lifestyle Today",
+      "loan_terms": {
+        "principal_inr": 100000,
+        "tenure_months": 18,
+        "advertised_rate_pct": 11.9,
+        "rate_type": "flat",
+        "equivalent_reducing_rate_before_fees_pct": 21.47,
+        "subvented_interest_rate_pct": 0.0,
+        "display_monthly_emi_inr": 6547.22
+      },
+      "disbursal_cut_breakdown": {
+        "disbursal_mode": "billed_on_statement",
+        "sanctioned_amount_inr": 100000,
+        "processing_fee_inr": 3000.0,
+        "platform_or_doc_fee_inr": 1500,
+        "forced_insurance_inr": 0,
+        "membership_fee_inr": 0,
+        "gst_on_upfront_fees_inr": 810.0,
+        "foregone_cash_discount_inr": 0,
+        "total_upfront_deducted_inr": 5310.0,
+        "net_received_inr": 100000,
+        "disbursal_cut_pct": 0.0
+      },
+      "true_cost_metrics": {
+        "monthly_irr_pct": 2.71,
+        "true_nominal_apr_pct": 32.49,
+        "true_effective_apr_pct": 37.8,
+        "apr_deception_gap_pct": 20.59,
+        "total_gst_on_emi_interest_inr": 3213.0,
+        "total_repayment_inr": 126372.96,
+        "total_cost_of_credit_inr": 26372.96,
+        "trap_score": 47,
+        "risk_tier": "High Risk / Misleading"
+      },
+      "simulators": {
+        "penalties": {
+          "bounce_charge_inr": 650,
+          "late_fee_inr": 1000,
+          "penal_interest_monthly_pct": 3.5,
+          "penal_compounding": true
+        },
+        "miss_1_emi_6m_extra_cost_inr": 3718.16,
+        "minimum_due_pct": null,
+        "minimum_due_floor_inr": null,
+        "rollover_fee_per_15d_inr": 0,
+        "foreclosure": {
+          "lock_in_months": 6,
+          "foreclosure_fee_pct": 4.5,
+          "note": "6-month lock-in + 4.5% foreclosure fee on remaining principal."
+        }
+      },
+      "rbi_kfs_compliance": {
+        "checks": {
+          "apr_disclosed_upfront": false,
+          "cooling_off_period_included": true,
+          "non_compounding_penal_charges": false,
+          "rbi_registered_lender_named": true,
+          "no_forced_bundling": true
+        },
+        "score_out_of_5": 3,
+        "grade": "C"
+      },
+      "fine_print": {
+        "raw_terms_snippet": "11.9% p.a. flat interest for 18 months. 3% processing fee and ₹1,500 documentation charge (+18% GST) apply. 18% GST is levied monthly on interest. Foreclosure permitted after 6 EMIs at 4.5% + GST.",
+        "highlighted_clauses": [
+          {
+            "phrase": "11.9% p.a. flat interest for 18 months",
+            "severity": "medium",
+            "plain_english": "Flat-to-reducing jump: 11.9% flat over 18 months is ~21.2% reducing—and ~35%+ APR after fees and GST."
+          },
+          {
+            "phrase": "Foreclosure permitted after 6 EMIs at 4.5% + GST",
+            "severity": "high",
+            "plain_english": "Prepayment penalty: Paying off early wipes out much of your expected interest savings."
+          }
+        ]
+      },
+      "amortization_schedule": [
+        {
+          "month": 1,
+          "emi_inr": 6725.72,
+          "principal_inr": 5555.56,
+          "interest_inr": 991.67,
+          "gst_on_interest_inr": 178.5,
+          "closing_balance_inr": 94444.44
+        },
+        {
+          "month": 2,
+          "emi_inr": 6725.72,
+          "principal_inr": 5555.56,
+          "interest_inr": 991.67,
+          "gst_on_interest_inr": 178.5,
+          "closing_balance_inr": 88888.89
+        },
+        {
+          "month": 3,
+          "emi_inr": 6725.72,
+          "principal_inr": 5555.56,
+          "interest_inr": 991.67,
+          "gst_on_interest_inr": 178.5,
+          "closing_balance_inr": 83333.33
+        },
+        {
+          "month": 4,
+          "emi_inr": 6725.72,
+          "principal_inr": 5555.56,
+          "interest_inr": 991.67,
+          "gst_on_interest_inr": 178.5,
+          "closing_balance_inr": 77777.78
+        },
+        {
+          "month": 5,
+          "emi_inr": 6725.72,
+          "principal_inr": 5555.56,
+          "interest_inr": 991.67,
+          "gst_on_interest_inr": 178.5,
+          "closing_balance_inr": 72222.22
+        },
+        {
+          "month": 6,
+          "emi_inr": 6725.72,
+          "principal_inr": 5555.56,
+          "interest_inr": 991.67,
+          "gst_on_interest_inr": 178.5,
+          "closing_balance_inr": 66666.67
+        },
+        {
+          "month": 7,
+          "emi_inr": 6725.72,
+          "principal_inr": 5555.56,
+          "interest_inr": 991.67,
+          "gst_on_interest_inr": 178.5,
+          "closing_balance_inr": 61111.11
+        },
+        {
+          "month": 8,
+          "emi_inr": 6725.72,
+          "principal_inr": 5555.56,
+          "interest_inr": 991.67,
+          "gst_on_interest_inr": 178.5,
+          "closing_balance_inr": 55555.56
+        },
+        {
+          "month": 9,
+          "emi_inr": 6725.72,
+          "principal_inr": 5555.56,
+          "interest_inr": 991.67,
+          "gst_on_interest_inr": 178.5,
+          "closing_balance_inr": 50000.0
+        },
+        {
+          "month": 10,
+          "emi_inr": 6725.72,
+          "principal_inr": 5555.56,
+          "interest_inr": 991.67,
+          "gst_on_interest_inr": 178.5,
+          "closing_balance_inr": 44444.44
+        },
+        {
+          "month": 11,
+          "emi_inr": 6725.72,
+          "principal_inr": 5555.56,
+          "interest_inr": 991.67,
+          "gst_on_interest_inr": 178.5,
+          "closing_balance_inr": 38888.89
+        },
+        {
+          "month": 12,
+          "emi_inr": 6725.72,
+          "principal_inr": 5555.56,
+          "interest_inr": 991.67,
+          "gst_on_interest_inr": 178.5,
+          "closing_balance_inr": 33333.33
+        },
+        {
+          "month": 13,
+          "emi_inr": 6725.72,
+          "principal_inr": 5555.56,
+          "interest_inr": 991.67,
+          "gst_on_interest_inr": 178.5,
+          "closing_balance_inr": 27777.78
+        },
+        {
+          "month": 14,
+          "emi_inr": 6725.72,
+          "principal_inr": 5555.56,
+          "interest_inr": 991.67,
+          "gst_on_interest_inr": 178.5,
+          "closing_balance_inr": 22222.22
+        },
+        {
+          "month": 15,
+          "emi_inr": 6725.72,
+          "principal_inr": 5555.56,
+          "interest_inr": 991.67,
+          "gst_on_interest_inr": 178.5,
+          "closing_balance_inr": 16666.67
+        },
+        {
+          "month": 16,
+          "emi_inr": 6725.72,
+          "principal_inr": 5555.56,
+          "interest_inr": 991.67,
+          "gst_on_interest_inr": 178.5,
+          "closing_balance_inr": 11111.11
+        },
+        {
+          "month": 17,
+          "emi_inr": 6725.72,
+          "principal_inr": 5555.56,
+          "interest_inr": 991.67,
+          "gst_on_interest_inr": 178.5,
+          "closing_balance_inr": 5555.56
+        },
+        {
+          "month": 18,
+          "emi_inr": 6725.72,
+          "principal_inr": 5555.56,
+          "interest_inr": 991.67,
+          "gst_on_interest_inr": 178.5,
+          "closing_balance_inr": 0.0
+        }
+      ]
+    },
+    {
+      "id": "FP-20",
+      "offer_name": "NeoSwipe Student Credit Line",
+      "lender_name": "NeoSwipe Campus Finance",
+      "category": "Credit Card Revolving",
+      "is_fair_benchmark": false,
+      "recommended_safe_switch_id": "FP-03",
+      "advertised_headline": "Pocket Credit for Students! Only 1.2% Per Month",
+      "loan_terms": {
+        "principal_inr": 20000,
+        "tenure_months": 6,
+        "advertised_rate_pct": 14.4,
+        "rate_type": "flat",
+        "equivalent_reducing_rate_before_fees_pct": 24.28,
+        "subvented_interest_rate_pct": 0.0,
+        "display_monthly_emi_inr": 3573.33
+      },
+      "disbursal_cut_breakdown": {
+        "disbursal_mode": "deducted_from_principal",
+        "sanctioned_amount_inr": 20000,
+        "processing_fee_inr": 500.0,
+        "platform_or_doc_fee_inr": 0,
+        "forced_insurance_inr": 0,
+        "membership_fee_inr": 999,
+        "gst_on_upfront_fees_inr": 269.82,
+        "foregone_cash_discount_inr": 0,
+        "total_upfront_deducted_inr": 1768.82,
+        "net_received_inr": 18231.18,
+        "disbursal_cut_pct": 8.84
+      },
+      "true_cost_metrics": {
+        "monthly_irr_pct": 5.21,
+        "true_nominal_apr_pct": 62.57,
+        "true_effective_apr_pct": 84.04,
+        "apr_deception_gap_pct": 48.17,
+        "total_gst_on_emi_interest_inr": 259.2,
+        "total_repayment_inr": 21699.18,
+        "total_cost_of_credit_inr": 3468.0,
+        "trap_score": 94,
+        "risk_tier": "Predatory Trap"
+      },
+      "simulators": {
+        "penalties": {
+          "bounce_charge_inr": 500,
+          "late_fee_inr": 650,
+          "penal_interest_monthly_pct": 3.5,
+          "penal_compounding": true
+        },
+        "miss_1_emi_6m_extra_cost_inr": 2323.66,
+        "minimum_due_pct": 5.0,
+        "minimum_due_floor_inr": 500,
+        "rollover_fee_per_15d_inr": 0,
+        "foreclosure": {
+          "lock_in_months": 2,
+          "foreclosure_fee_pct": 3.0,
+          "note": "2-month lock-in + 3% closure fee; annual membership is non-refundable."
+        }
+      },
+      "rbi_kfs_compliance": {
+        "checks": {
+          "apr_disclosed_upfront": false,
+          "cooling_off_period_included": false,
+          "non_compounding_penal_charges": false,
+          "rbi_registered_lender_named": true,
+          "no_forced_bundling": false
+        },
+        "score_out_of_5": 1,
+        "grade": "F"
+      },
+      "fine_print": {
+        "raw_terms_snippet": "1.2% per month flat rate. Annual Campus Club membership (₹999 + GST) and 2.5% draw fee deducted from first withdrawal. Unpaid balances beyond minimum due (5%) roll over at 3.5% monthly compounding interest.",
+        "highlighted_clauses": [
+          {
+            "phrase": "Annual Campus Club membership (₹999 + GST) and 2.5% draw fee deducted from first withdrawal",
+            "severity": "high",
+            "plain_english": "Student trap: Deducting ₹1,769 upfront on a ₹20,000 credit line pushes true APR past 70%."
+          },
+          {
+            "phrase": "roll over at 3.5% monthly compounding interest",
+            "severity": "high",
+            "plain_english": "Revolving spiral: Missing full payment switches you to 42%+ compounding credit-card debt."
+          }
+        ]
+      },
+      "amortization_schedule": [
+        {
+          "month": 1,
+          "emi_inr": 3616.53,
+          "principal_inr": 3333.33,
+          "interest_inr": 240.0,
+          "gst_on_interest_inr": 43.2,
+          "closing_balance_inr": 16666.67
+        },
+        {
+          "month": 2,
+          "emi_inr": 3616.53,
+          "principal_inr": 3333.33,
+          "interest_inr": 240.0,
+          "gst_on_interest_inr": 43.2,
+          "closing_balance_inr": 13333.33
+        },
+        {
+          "month": 3,
+          "emi_inr": 3616.53,
+          "principal_inr": 3333.33,
+          "interest_inr": 240.0,
+          "gst_on_interest_inr": 43.2,
+          "closing_balance_inr": 10000.0
+        },
+        {
+          "month": 4,
+          "emi_inr": 3616.53,
+          "principal_inr": 3333.33,
+          "interest_inr": 240.0,
+          "gst_on_interest_inr": 43.2,
+          "closing_balance_inr": 6666.67
+        },
+        {
+          "month": 5,
+          "emi_inr": 3616.53,
+          "principal_inr": 3333.33,
+          "interest_inr": 240.0,
+          "gst_on_interest_inr": 43.2,
+          "closing_balance_inr": 3333.33
+        },
+        {
+          "month": 6,
+          "emi_inr": 3616.53,
+          "principal_inr": 3333.33,
+          "interest_inr": 240.0,
+          "gst_on_interest_inr": 43.2,
+          "closing_balance_inr": 0.0
+        }
+      ]
+    }
+  ]
+}
