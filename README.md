@@ -68,7 +68,7 @@ cd tc
 
 **Dataset:** `fineprint_xray_20_offers.json` is included in the repository. If the TrueCost application provides an **Import JSON** control, select this file to load the sample offers. The application must be configured to read this filename or the corresponding relative path.
 
-> **Running the web app:** The repository currently documents the application and includes its sample dataset. To run or deploy the interface, add the application entry file (for example, `index.html`) and any required assets. Then open `index.html` in a modern browser or deploy the folder as a static site.
+> **Running the web app:** The repository includes the complete application in `index.html` and the sample dataset in `fineprint_xray_20_offers.json`. Open `index.html` in a modern browser, or deploy the repository as a static site.
 
 ## Project Files
 
