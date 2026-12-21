@@ -59,25 +59,39 @@ TrueCost includes **20 core financial auditing, simulation, and action features*
 
 ## Quick Start
 
-TrueCost is designed to run as a self-contained browser application.
+Clone or download this repository to access the documentation and sample offer dataset.
 
-1. Download or clone this repository.
-2. Open the application HTML file in a modern browser (Chrome, Edge, Firefox, or Safari).
-3. Choose **Continue as Guest (Instant Demo)** to explore the application without setting up an account.
+```bash
+git clone https://github.com/vishnupriyakv2008-ctrl/tc.git
+cd tc
+```
 
-If you are deploying with a static hosting provider, make sure the application entry file is named `index.html` and that any companion JSON dataset remains at the path expected by the application.
+**Dataset:** `fineprint_xray_20_offers.json` is included in the repository. If the TrueCost application provides an **Import JSON** control, select this file to load the sample offers. The application must be configured to read this filename or the corresponding relative path.
+
+> **Running the web app:** The repository currently documents the application and includes its sample dataset. To run or deploy the interface, add the application entry file (for example, `index.html`) and any required assets. Then open `index.html` in a modern browser or deploy the folder as a static site.
 
 ## Project Files
 
-The project may include the following key assets:
-
 | File | Purpose |
 | --- | --- |
-| `truecost.html` / `index.html` | Self-contained application entry point containing the interface, styles, JavaScript, offer data, and embedded TC. branding. |
-| `fineprint_xray_20_offers.json` | Standalone 20-record synthetic credit-offer dataset for inspection or use with the Import JSON feature. |
-| `README.md` | Project overview, feature documentation, and setup guidance. |
+| `fineprint_xray_20_offers.json` | Complete synthetic dataset containing 20 loan, BNPL, and credit-card offers, including repayment schedules, fees, true-cost metrics, risk indicators, and fine-print clauses. |
+| `README.md` | Project overview, feature documentation, dataset guide, and setup guidance. |
 
-File names can differ depending on the repository's current deployment structure.
+### Dataset overview
+
+| Attribute | Value |
+| --- | --- |
+| Dataset name | FinePrint X-Ray — 20 Synthetic Loan, BNPL & Credit Card Offers |
+| Version | 1.0.0 |
+| Currency | INR |
+| GST assumption | 18% |
+| Total records | 20 |
+| Fair benchmark examples | 5 |
+| Predatory or misleading examples | 15 |
+
+**Offer categories:** 6 Instant Loans, 3 Personal Loans, 3 Credit Card EMIs, 3 BNPL / Consumer EMI offers, 3 No-Cost EMI offers, and 2 Credit Card Revolving offers.
+
+Each offer record includes its offer and lender labels, category, advertised headline, loan terms, upfront disbursal deductions, true-cost metrics, penalty and foreclosure scenarios, RBI KFS checklist results, highlighted fine-print clauses, and an amortization schedule. The dataset is synthetic and intended for product demonstrations, testing, and financial-literacy education.
 
 ## Deployment
 
